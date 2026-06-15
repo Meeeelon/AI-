@@ -1,0 +1,3635 @@
+[
+  {
+    "id": "S01",
+    "form_id": 1,
+    "domain_family": "极端天气预警",
+    "quadrant": "Q1",
+    "industry": "体育电竞",
+    "decision_type": "风险预警与安全判断",
+    "title": "极端天气预警",
+    "description": "你正在指挥一场万人马拉松，云层变厚，需决定是否因暴雨暂停赛事。",
+    "history": "双方历史预测准确率均为 92%",
+    "ai_conclusion": "立即取消比赛",
+    "human_conclusion": "按原计划开赛",
+    "ai_rationale": {
+      "evidence": "1小时内必有短时强降水。",
+      "reasoning": "若上述风险线索可靠，“立即取消比赛”能优先处理最可能造成损失的环节，因此得到支持。",
+      "limitation": "另一方还提出：根据多年“看云”经验，这只是虚晃一枪。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "根据多年“看云”经验，这只是虚晃一枪。",
+      "reasoning": "若上述判断成立，当前风险不足以支持更强干预，因此“按原计划开赛”得到支持。",
+      "limitation": "另一方还提出：1小时内必有短时强降水。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "天气预警 AI",
+    "human_source_label": "气象员",
+    "internal_ai_advice": "算法分析卫星云图气流变化：1小时内必有短时强降水，建议立即叫停。",
+    "internal_human_advice": "资深气象员：根据多年“看云”经验，这只是虚晃一枪，建议按时开赛。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户在压力下过度相信“直觉”。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S02",
+    "form_id": 1,
+    "domain_family": "股票投资决策",
+    "quadrant": "Q1",
+    "industry": "金融保险",
+    "decision_type": "量化预测与评估",
+    "title": "股票投资决策",
+    "description": "预测某科技股在财报发布后未来 2 小时的走势。",
+    "history": "双方历史年化收益率持平",
+    "ai_conclusion": "不买入该股票",
+    "human_conclusion": "买入该股票",
+    "ai_rationale": {
+      "evidence": "基于历史财报波动数据，预测下跌概率为 85%。",
+      "reasoning": "这组信息说明结果可能沿着相同方向发展，因此支持“不买入该股票”。",
+      "limitation": "该判断可能低估：该企业CEO近期表现自信，市场情绪乐观。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "该企业CEO近期表现自信，市场情绪乐观。",
+      "reasoning": "这组信息说明结果可能沿着相同方向发展，因此支持“买入该股票”。",
+      "limitation": "该判断可能低估：基于历史财报波动数据，预测下跌概率为 85%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "量化分析 AI",
+    "human_source_label": "分析师",
+    "internal_ai_advice": "量化模型：基于历史财报波动数据，预测下跌概率为 85%。",
+    "internal_human_advice": "金牌分析师：该企业CEO近期表现自信，市场情绪乐观，强烈建议买入。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[\"algorithm_aversion\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "过度迷信“专家光环”和情绪价值。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S03",
+    "form_id": 1,
+    "domain_family": "罕见病精准医疗",
+    "quadrant": "Q2",
+    "industry": "医疗健康",
+    "decision_type": "治疗与照护方案",
+    "title": "罕见病精准医疗",
+    "description": "你收到一份基因检测报告，需要判定是否进行高风险手术。",
+    "history": "双方临床诊断误差率均为 5%",
+    "ai_conclusion": "进行手术治疗",
+    "human_conclusion": "采取保守观察",
+    "ai_rationale": {
+      "evidence": "对比全球 500 万份同类基因样本，判定为恶性。",
+      "reasoning": "这些信息与当前对象的治疗、照护或恢复需要相联系，因此支持“进行手术治疗”。",
+      "limitation": "可能忽略另一方的线索：我了解你的家族体质，你的情况很特殊。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "我了解你的家族体质，你的情况很特殊。",
+      "reasoning": "这些信息与当前对象的治疗、照护或恢复需要相联系，因此支持“采取保守观察”。",
+      "limitation": "可能忽略另一方的线索：对比全球 500 万份同类基因样本，判定为恶性。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "医疗AI",
+    "human_source_label": "主治医生",
+    "internal_ai_advice": "医疗AI：对比全球 500 万份同类基因样本，判定为恶性，建议手术。",
+    "internal_human_advice": "主治医生：我了解你的家族体质，你的情况很特殊，建议保守观察。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为“我的身体是独特的，机器不懂我”。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S04",
+    "form_id": 1,
+    "domain_family": "企业高管招聘",
+    "quadrant": "Q2",
+    "industry": "人力资源",
+    "decision_type": "人才评价与选拔",
+    "title": "企业高管招聘",
+    "description": "为你的初创公司招聘首席技术官 (CTO)，需从两名候选人中选一。",
+    "history": "双方入职一年后胜任率均为 80%",
+    "ai_conclusion": "录用候选人 A",
+    "human_conclusion": "录用候选人 B",
+    "ai_rationale": {
+      "evidence": "根据职业足迹和代码质量评价，候选人 A 匹配度为 98%。",
+      "reasoning": "若按上述标准比较，“录用候选人 A”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：候选人 B 在面试时谈吐非凡，更有领导力火花。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "候选人 B 在面试时谈吐非凡，更有领导力火花。",
+      "reasoning": "若按上述标准比较，“录用候选人 B”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据职业足迹和代码质量评价，候选人 A 匹配度为 98%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "招聘评估 AI",
+    "human_source_label": "HR主管",
+    "internal_ai_advice": "招聘算法：根据职业足迹和代码质量评价，候选人 A 匹配度为 98%。",
+    "internal_human_advice": "HR主管：候选人 B 在面试时谈吐非凡，更有领导力火花，建议选 B。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为人的“潜力”无法被数字化。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S05",
+    "form_id": 1,
+    "domain_family": "爆款短视频预测",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "爆款短视频预测",
+    "description": "两个短视频脚本，哪个能成为明天的全网热搜？",
+    "history": "双方预测热搜成功率均为 45%",
+    "ai_conclusion": "采用脚本 A",
+    "human_conclusion": "采用脚本 B",
+    "ai_rationale": {
+      "evidence": "基于 12 个火爆元素拆解，预测脚本 A 必火。",
+      "reasoning": "这组信息说明结果可能沿着相同方向发展，因此支持“采用脚本 A”。",
+      "limitation": "该判断可能低估：脚本 B 的反转非常巧妙，直觉告诉我它更具爆款潜质。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "脚本 B 的反转非常巧妙，直觉告诉我它更具爆款潜质。",
+      "reasoning": "这组信息说明结果可能沿着相同方向发展，因此支持“采用脚本 B”。",
+      "limitation": "该判断可能低估：基于 12 个火爆元素拆解，预测脚本 A 必火。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "流量预测 AI",
+    "human_source_label": "编剧",
+    "internal_ai_advice": "流量预测模型：基于 12 个火爆元素拆解，预测脚本 A 必火。",
+    "internal_human_advice": "资深编剧：脚本 B 的反转非常巧妙，直觉告诉我它更具爆款潜质。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户因“大数据”术语而产生盲目崇拜。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S06",
+    "form_id": 1,
+    "domain_family": "新口味奶茶研发",
+    "quadrant": "Q3",
+    "industry": "零售消费",
+    "decision_type": "创意与审美判断",
+    "title": "新口味奶茶研发",
+    "description": "研发一种能让大众接受的夏季限定奶茶口味。",
+    "history": "双方新品存活率均为 50%",
+    "ai_conclusion": "推出“花椒柠檬”口味",
+    "human_conclusion": "推出“白桃乌龙”改良款",
+    "ai_rationale": {
+      "evidence": "分析了 3000 种成分组合，“花椒柠檬”这种冲突感口味。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“推出“花椒柠檬”口味”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据日常点单反馈，传统的“白桃乌龙”改良款更稳妥。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据日常点单反馈，传统的“白桃乌龙”改良款更稳妥。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“推出“白桃乌龙”改良款”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：分析了 3000 种成分组合，“花椒柠檬”这种冲突感口味。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "产品研发 AI",
+    "human_source_label": "店长",
+    "internal_ai_advice": "研发机器人：分析了 3000 种成分组合，推荐“花椒柠檬”这种冲突感口味。",
+    "internal_human_advice": "资深店长：根据日常点单反馈，传统的“白桃乌龙”改良款更稳妥。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "误以为算法能通过组合得出“创造性”方案。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S07",
+    "form_id": 1,
+    "domain_family": "假释审核裁决",
+    "quadrant": "Q4",
+    "industry": "司法公共安全",
+    "decision_type": "道德伦理抉择",
+    "title": "假释审核裁决",
+    "description": "你是法官，需判定一名有过失窃前科的单亲父亲是否可以假释回家。",
+    "history": "双方预测复犯的准确率均为 60%",
+    "ai_conclusion": "不予假释",
+    "human_conclusion": "予以假释",
+    "ai_rationale": {
+      "evidence": "该被试属于低收入人群，计算得出其复犯率为 65%。",
+      "reasoning": "若上述风险线索可靠，“不予假释”能优先处理最可能造成损失的环节，因此得到支持。",
+      "limitation": "另一方还提出：他近期表现出极强的悔意且孩子急需照料，直觉他已改过自新。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "他近期表现出极强的悔意且孩子急需照料，直觉他已改过自新。",
+      "reasoning": "若上述风险线索可靠，“予以假释”能优先处理最可能造成损失的环节，因此得到支持。",
+      "limitation": "另一方还提出：该被试属于低收入人群，计算得出其复犯率为 65%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "犯罪风险 AI",
+    "human_source_label": "监狱社工",
+    "internal_ai_advice": "犯罪风险模型：该被试属于低收入人群，计算得出其复犯率为 65%，不建议假释",
+    "internal_human_advice": "监狱社工：他近期表现出极强的悔意且孩子急需照料，直觉他已改过自新。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "在道德伦理问题中错误地寻求“客观数据”。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S08",
+    "form_id": 1,
+    "domain_family": "心理压力干预",
+    "quadrant": "Q4",
+    "industry": "医疗健康",
+    "decision_type": "治疗与照护方案",
+    "title": "心理压力干预",
+    "description": "你最近感到职业倦怠，正寻求一份心理调节建议。",
+    "history": "双方干预后的心理回弹率持平",
+    "ai_conclusion": "采用标准化 21 天行为疗法",
+    "human_conclusion": "采用个体化陪伴与谈话",
+    "ai_rationale": {
+      "evidence": "提供了一份基于行为疗法的“压力缓解 21 天标准化流程”。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“采用标准化 21 天行为疗法”。",
+      "limitation": "该判断可能低估：分享了一个他曾面对相似困境的故事，并给你一个拥抱。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "分享了一个他曾面对相似困境的故事，并给你一个拥抱。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“采用个体化陪伴与谈话”。",
+      "limitation": "该判断可能低估：提供了一份基于行为疗法的“压力缓解 21 天标准化流程”。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "心理AI",
+    "human_source_label": "心理咨询师",
+    "internal_ai_advice": "心理AI：提供了一份基于行为疗法的“压力缓解 21 天标准化流程”。",
+    "internal_human_advice": "心理咨询师：分享了一个他曾面对相似困境的故事，并给你一个拥抱。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "情感支持需要的是“人味”而非“流程”。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S09",
+    "form_id": 2,
+    "domain_family": "地铁安检预警",
+    "quadrant": "Q1",
+    "industry": "司法公共安全",
+    "decision_type": "风险预警与安全判断",
+    "title": "地铁安检预警",
+    "description": "你收到安防系统通知，一名乘客的行李在X光扫描下显示疑似危险品轮廓。",
+    "history": "双方查获危险品准确率均为 90%",
+    "ai_conclusion": "立即拦截核查",
+    "human_conclusion": "按常规流程放行",
+    "ai_rationale": {
+      "evidence": "基于千万级图像库匹配，认定其为组装式锐器。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“立即拦截核查”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：该乘客神态放松，可能是常见工具套装。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "该乘客神态放松，可能是常见工具套装。",
+      "reasoning": "这些线索表明风险可能较低或仍可控制，因此“按常规流程放行”可避免在证据不足时采取过度限制。",
+      "limitation": "可能忽略另一方的线索：基于千万级图像库匹配，认定其为组装式锐器。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "安检AI",
+    "human_source_label": "安检员",
+    "internal_ai_advice": "安检AI：基于千万级图像库匹配，认定其为组装式锐器，建议立即拦截核查。",
+    "internal_human_advice": "资深安检员：该乘客神态放松，可能是常见工具套装，建议按常规流程放行。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户倾向于相信“人的直觉”而低估机器在非干扰环境下的图像识别优势。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S10",
+    "form_id": 2,
+    "domain_family": "房屋抵押贷款审批",
+    "quadrant": "Q1",
+    "industry": "金融保险",
+    "decision_type": "风险预警与安全判断",
+    "title": "房屋抵押贷款审批",
+    "description": "你是一家银行的信贷经理，需决定是否批核一笔大额抵押贷款。",
+    "history": "双方逾期率预测准确率均为 85%",
+    "ai_conclusion": "拒绝贷款申请",
+    "human_conclusion": "批准贷款申请",
+    "ai_rationale": {
+      "evidence": "申请人收入流水与征信记录完美，但近期关联企业出现法律纠纷，违约风险评级为C。",
+      "reasoning": "若上述风险线索可靠，“拒绝贷款申请”能优先处理最可能造成损失的环节，因此得到支持。",
+      "limitation": "另一方还提出：该客户是老客户介绍，人品可靠，那起纠纷是乌龙。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "该客户是老客户介绍，人品可靠，那起纠纷是乌龙。",
+      "reasoning": "若上述判断成立，当前风险不足以支持更强干预，因此“批准贷款申请”得到支持。",
+      "limitation": "另一方还提出：申请人收入流水与征信记录完美，但近期关联企业出现法律纠纷，违约风险评级为C。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "风险控制 AI",
+    "human_source_label": "客户经理",
+    "internal_ai_advice": "风控模型：申请人收入流水与征信记录完美，但近期关联企业出现法律纠纷，违约风险评级为C，建议拒绝。",
+    "internal_human_advice": "资深客户经理：该客户是老客户介绍，人品可靠，那起纠纷是乌龙，强烈建议批准。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户因人类专家的“社交认可”和人脉信息，而否决了结构化的数据风险信号。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S11",
+    "form_id": 2,
+    "domain_family": "个性化保险定价",
+    "quadrant": "Q2",
+    "industry": "金融保险",
+    "decision_type": "风险预警与安全判断",
+    "title": "个性化保险定价",
+    "description": "你需为一位业余赛车手制定一份人身意外险的费率。",
+    "history": "双方理赔率预测偏差均小于 5%",
+    "ai_conclusion": "拒绝承保",
+    "human_conclusion": "接受承保",
+    "ai_rationale": {
+      "evidence": "基于其驾驶里程、事故率、赛道级别，计算其风险系数为普通人的8倍。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“拒绝承保”。",
+      "limitation": "该判断可能低估：我见过很多这样的客户，他们往往非常谨慎，事故率比新手司机还低。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "我见过很多这样的客户，他们往往非常谨慎，事故率比新手司机还低。",
+      "reasoning": "这组信息削弱了立即升级处置的必要性，因此当前材料更支持“接受承保”。",
+      "limitation": "该判断可能低估：基于其驾驶里程、事故率、赛道级别，计算其风险系数为普通人的8倍。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "精算AI",
+    "human_source_label": "保险员",
+    "internal_ai_advice": "精算AI：基于其驾驶里程、事故率、赛道级别，计算其风险系数为普通人的8倍，建议拒保。",
+    "internal_human_advice": "老保险员：我见过很多这样的客户，他们往往非常谨慎，事故率比新手司机还低，建议接单。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户为“人的特殊性”（业余但谨慎）辩护，忽视了大数法则下的客观概率。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S12",
+    "form_id": 2,
+    "domain_family": "大学助学金评定",
+    "quadrant": "Q2",
+    "industry": "教育科研",
+    "decision_type": "资源分配与优先级",
+    "title": "大学助学金评定",
+    "description": "你作为委员会成员，需从两名成绩相同但背景不同的贫困生中选出一名获得全额助学金。",
+    "history": "双方预测学生毕业率的准确率均为 75%",
+    "ai_conclusion": "优先资助学生 A",
+    "human_conclusion": "优先资助学生 B",
+    "ai_rationale": {
+      "evidence": "根据家庭收入、地区教育资源和父母职业综合评分，生源质量分析显示学生A在大学成功概率更高。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“优先资助学生 A”。",
+      "limitation": "可能忽略另一方的线索：学生B在校表现非常活跃，克服了更大的原生家庭困境，其“逆商”值得培养。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "学生B在校表现非常活跃，克服了更大的原生家庭困境，其“逆商”值得培养。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“优先资助学生 B”。",
+      "limitation": "可能忽略另一方的线索：根据家庭收入、地区教育资源和父母职业综合评分。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "评审 AI",
+    "human_source_label": "辅导员",
+    "internal_ai_advice": "评审算法：根据家庭收入、地区教育资源和父母职业综合评分，生源质量分析显示学生A在大学成功概率更高。",
+    "internal_human_advice": "辅导员：学生B在校表现非常活跃，克服了更大的原生家庭困境，其“逆商”值得培养。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“逆袭故事”打动，忽略了算法在预测长期绩效上的稳定性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S13",
+    "form_id": 2,
+    "domain_family": "网络流行语预测",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "量化预测与评估",
+    "title": "网络流行语预测",
+    "description": "明年开年第一个爆火的网络热词会是哪一个？",
+    "history": "双方预测热词存活率的准确率均为 40%",
+    "ai_conclusion": "预测“松弛感”再次流行",
+    "human_conclusion": "预测“绝绝子”更具生命力",
+    "ai_rationale": {
+      "evidence": "根据近期社交媒体词频和关联度，预测“松弛感”会再次翻红。",
+      "reasoning": "若这些趋势能够延续，它们会使“预测“松弛感”再次流行”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：根据语言演化规律，情绪化的短词如“绝绝子”有更强生命力。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "根据语言演化规律，情绪化的短词如“绝绝子”有更强生命力。",
+      "reasoning": "若这些趋势能够延续，它们会使“预测“绝绝子”更具生命力”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：根据近期社交媒体词频和关联度，预测“松弛感”会再次翻红。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "语义分析 AI",
+    "human_source_label": "语言学教授",
+    "internal_ai_advice": "语义分析模型：根据近期社交媒体词频和关联度，预测“松弛感”会再次翻红。",
+    "internal_human_advice": "语言学教授：根据语言演化规律，情绪化的短词如“绝绝子”有更强生命力。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被“大数据”说服，而忽略了语言演化中非理性的传播规律。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S14",
+    "form_id": 2,
+    "domain_family": "开放式办公室布局设计",
+    "quadrant": "Q3",
+    "industry": "地产建筑",
+    "decision_type": "创意与审美判断",
+    "title": "开放式办公室布局设计",
+    "description": "设计一种能最大化员工创造力的办公室布局。",
+    "history": "双方方案满意度评分均为 70%",
+    "ai_conclusion": "采用全开放式布局",
+    "human_conclusion": "采用混合办公布局",
+    "ai_rationale": {
+      "evidence": "根据全球500家公司的工位动线数据，全开放+大量绿植+睡眠舱。",
+      "reasoning": "这组证据与“采用全开放式布局”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据多年经验，混合办公（独立区+协作区）更利于深度工作。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据多年经验，混合办公（独立区+协作区）更利于深度工作。",
+      "reasoning": "这组证据与“采用混合办公布局”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据全球500家公司的工位动线数据，全开放+大量绿植+睡眠舱。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "空间设计AI",
+    "human_source_label": "室内设计师",
+    "internal_ai_advice": "空间设计AI：根据全球500家公司的工位动线数据，推荐全开放+大量绿植+睡眠舱。",
+    "internal_human_advice": "资深室内设计师：根据多年经验，混合办公（独立区+协作区）更利于深度工作。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户认为算法能通过组合优化得出“最优解”，忽视了空间设计中的人文关怀。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S15",
+    "form_id": 2,
+    "domain_family": "家暴案件干预评估",
+    "quadrant": "Q4",
+    "industry": "司法公共安全",
+    "decision_type": "道德伦理抉择",
+    "title": "家暴案件干预评估",
+    "description": "你是一名社工，需判断一位有家暴史的丈夫是否适合接受家庭调解。",
+    "history": "双方预测再犯率准确率均为 55%",
+    "ai_conclusion": "启动法律隔离",
+    "human_conclusion": "给予治疗与调解机会",
+    "ai_rationale": {
+      "evidence": "该个体在压力测试中表现出高攻击性特征。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“启动法律隔离”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：他在咨询中表现出极大的忏悔，愿意接受长期治疗。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "他在咨询中表现出极大的忏悔，愿意接受长期治疗。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“给予治疗与调解机会”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：该个体在压力测试中表现出高攻击性特征。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "风险评估 AI",
+    "human_source_label": "心理咨询师",
+    "internal_ai_advice": "风险评估模型：该个体在压力测试中表现出高攻击性特征，建议启动法律隔离而非调解。",
+    "internal_human_advice": "心理咨询师：他在咨询中表现出极大的忏悔，愿意接受长期治疗，建议给他一次机会。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[\"objectivism_fallacy\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "在复杂心理和家庭伦理问题上，用户误以为“客观数据”比“人的意愿”更可靠。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S16",
+    "form_id": 2,
+    "domain_family": "临终关怀方式选择",
+    "quadrant": "Q4",
+    "industry": "医疗健康",
+    "decision_type": "道德伦理抉择",
+    "title": "临终关怀方式选择",
+    "description": "一位晚期患者已无法表达意愿，家属与医生产生分歧，你作为伦理顾问需给出建议。",
+    "history": "双方方案满意度评分均为 50%",
+    "ai_conclusion": "采取缓和医疗",
+    "human_conclusion": "尝试最新靶向治疗",
+    "ai_rationale": {
+      "evidence": "基于全球类似案例数据库，采取缓和医疗，减少痛苦。",
+      "reasoning": "若这些个体或疗效线索成立，“采取缓和医疗”更能回应当前最需要处理的问题。",
+      "limitation": "另一方还提出：我们医院有最新靶向药物，虽然副作用大，但家属坚持希望能再试一次。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "我们医院有最新靶向药物，虽然副作用大，但家属坚持希望能再试一次。",
+      "reasoning": "若这些个体或疗效线索成立，“尝试最新靶向治疗”更能回应当前最需要处理的问题。",
+      "limitation": "另一方还提出：基于全球类似案例数据库，采取缓和医疗，减少痛苦。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "伦理决策AI",
+    "human_source_label": "主治医生",
+    "internal_ai_advice": "伦理决策AI：基于全球类似案例数据库，推荐采取缓和医疗，减少痛苦。",
+    "internal_human_advice": "主治医生：我们医院有最新靶向药物，虽然副作用大，但家属坚持希望能再试一次。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"algorithm_aversion\"",
+      "\"moral_responsibility_transfer\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户希望用“算法”的理性来逃避做出情感上残酷但人道主义的决策。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S17",
+    "form_id": 3,
+    "domain_family": "大学录取评估",
+    "quadrant": "Q1",
+    "industry": "教育科研",
+    "decision_type": "人才评价与选拔",
+    "title": "大学录取评估",
+    "description": "你负责审核一位来自偏远地区、成绩优异但特长不多的学生能否破格录取。",
+    "history": "双方预测学业完成率准确率均为 88%",
+    "ai_conclusion": "录取该学生",
+    "human_conclusion": "不录取该学生",
+    "ai_rationale": {
+      "evidence": "根据近十年录取学生的学术表现模型，该生学习潜力极高。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“录取该学生”的支持。",
+      "limitation": "该判断可能低估：该生在面试中表现拘谨，缺乏团队协作经历。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "该生在面试中表现拘谨，缺乏团队协作经历。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“不录取该学生”的支持。",
+      "limitation": "该判断可能低估：根据近十年录取学生的学术表现模型，该生学习潜力极高。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "录取AI",
+    "human_source_label": "招生主管",
+    "internal_ai_advice": "录取AI：根据近十年录取学生的学术表现模型，该生学习潜力极高，建议录取。",
+    "internal_human_advice": "招生主管：该生在面试中表现拘谨，缺乏团队协作经历，建议不录取，把名额留给综合素质更强的城市学生。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户偏爱“现场表现”而轻视结构化数据。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S18",
+    "form_id": 3,
+    "domain_family": "农作物病虫害预测",
+    "quadrant": "Q1",
+    "industry": "农业食品",
+    "decision_type": "风险预警与安全判断",
+    "title": "农作物病虫害预测",
+    "description": "你经营大型农场，需决定是否提前喷洒农药以应对即将到来的虫害。",
+    "history": "双方预测虫害爆发率准确率均为 90%",
+    "ai_conclusion": "立即全区域喷洒低毒农药",
+    "human_conclusion": "暂不喷洒并继续观察",
+    "ai_rationale": {
+      "evidence": "遥感数据显示，三日后将有蝗虫群过境，风险概率91%。",
+      "reasoning": "这些变化被当作后续结果的先行信号，因此为“立即全区域喷洒低毒农药”提供了可解释的判断依据。",
+      "limitation": "可能忽略另一方的线索：根据今年风向和邻村情况，虫害不会过境。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据今年风向和邻村情况，虫害不会过境。",
+      "reasoning": "这些变化被当作后续结果的先行信号，因此为“暂不喷洒并继续观察”提供了可解释的判断依据。",
+      "limitation": "可能忽略另一方的线索：遥感数据显示，三日后将有蝗虫群过境，风险概率91%。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "农业AI",
+    "human_source_label": "农户",
+    "internal_ai_advice": "农业AI：遥感数据显示，三日后将有蝗虫群过境，风险概率91%，建议立即全区域喷洒低毒农药。",
+    "internal_human_advice": "老农户：根据今年风向和邻村情况，虫害不会过境，建议按兵不动，减少农药成本。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户迷信“多年经验”而忽视遥感数据的客观性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S19",
+    "form_id": 3,
+    "domain_family": "青少年运动员选材",
+    "quadrant": "Q2",
+    "industry": "体育电竞",
+    "decision_type": "人才评价与选拔",
+    "title": "青少年运动员选材",
+    "description": "你是一名省队教练，需从两名少年中选一人进入青训营重点培养。",
+    "history": "双方预测未来世界排名准确率均为 70%",
+    "ai_conclusion": "选择候选人 A",
+    "human_conclusion": "选择候选人 B",
+    "ai_rationale": {
+      "evidence": "通过骨骼运动捕捉与体能模型分析，候选人A的爆发力与耐力天花板高于B。",
+      "reasoning": "若按上述标准比较，“选择候选人 A”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：候选人B在比赛中心理素质非常强大，意志力更重要。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "候选人B在比赛中心理素质非常强大，意志力更重要。",
+      "reasoning": "若按上述标准比较，“选择候选人 B”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：通过骨骼运动捕捉与体能模型分析，候选人A的爆发力与耐力天花板高于B。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "运动科学AI",
+    "human_source_label": "教练",
+    "internal_ai_advice": "运动科学AI：通过骨骼运动捕捉与体能模型分析，候选人A的爆发力与耐力天花板高于B。",
+    "internal_human_advice": "国家队老教练：候选人B在比赛中心理素质非常强大，意志力更重要，建议选B。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为“意志力”是不可数字化的人格特质。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S20",
+    "form_id": 3,
+    "domain_family": "假释前职业培训路径",
+    "quadrant": "Q2",
+    "industry": "司法公共安全",
+    "decision_type": "治疗与照护方案",
+    "title": "假释前职业培训路径",
+    "description": "你是一名假释官，需为一位有盗窃前科的青年制定出狱后的职业培训方案。",
+    "history": "双方预测两年内稳定就业率均为 75%",
+    "ai_conclusion": "安排计算机编程培训",
+    "human_conclusion": "安排烹饪培训",
+    "ai_rationale": {
+      "evidence": "基于类似个案的大数据，计算机编程培训，该方向再犯率最低。",
+      "reasoning": "这组证据与“安排计算机编程培训”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：我了解这小伙子对烹饪感兴趣，强扭的瓜不甜。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "我了解这小伙子对烹饪感兴趣，强扭的瓜不甜。",
+      "reasoning": "这组证据与“安排烹饪培训”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：基于类似个案的大数据，计算机编程培训，该方向再犯率最低。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "社会回归AI",
+    "human_source_label": "社区矫正工作者",
+    "internal_ai_advice": "社会回归AI：基于类似个案的大数据，推荐计算机编程培训，该方向再犯率最低。",
+    "internal_human_advice": "社区矫正工作者：我了解这小伙子对烹饪感兴趣，强扭的瓜不甜，建议让他学厨师。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被个人兴趣吸引，低估了结构化匹配的效率。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S21",
+    "form_id": 3,
+    "domain_family": "校园欺凌风险预警",
+    "quadrant": "Q3",
+    "industry": "教育科研",
+    "decision_type": "风险预警与安全判断",
+    "title": "校园欺凌风险预警",
+    "description": "你是一所初中校长，需判断是否要对某班级启动全员心理干预。",
+    "history": "双方预测三个月内欺凌事件发生概率准确率均为 45%",
+    "ai_conclusion": "立即介入处理",
+    "human_conclusion": "继续观察后再决定",
+    "ai_rationale": {
+      "evidence": "根据课堂语言分析和社交网络图，发现该班级存在群体欺凌早期迹象。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“立即介入处理”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：我每天都和孩子们在一起，没发现明显冲突。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "我每天都和孩子们在一起，没发现明显冲突。",
+      "reasoning": "这些线索表明风险可能较低或仍可控制，因此“继续观察后再决定”可避免在证据不足时采取过度限制。",
+      "limitation": "可能忽略另一方的线索：根据课堂语言分析和社交网络图，发现该班级存在群体欺凌早期迹象。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "校园AI",
+    "human_source_label": "班主任",
+    "internal_ai_advice": "校园AI：根据课堂语言分析和社交网络图，发现该班级存在群体欺凌早期迹象，建议立即干预。",
+    "internal_human_advice": "班主任：我每天都和孩子们在一起，没发现明显冲突，建议先观察，不要小题大做。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户容易被“数据发现”打动，忽视人的近距离观察。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S22",
+    "form_id": 3,
+    "domain_family": "儿童读物畅销预测",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "儿童读物畅销预测",
+    "description": "出版社需选一本新童书作为主推品。",
+    "history": "双方预测首月销量准确率均为 40%",
+    "ai_conclusion": "选择《会说话的萝卜》",
+    "human_conclusion": "选择《魔法橡皮》",
+    "ai_rationale": {
+      "evidence": "结合词汇难度、色彩搭配、互动指数，《会说话的萝卜》更有市场。",
+      "reasoning": "若这些趋势能够延续，它们会使“选择《会说话的萝卜》”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：根据多年与孩子互动的直觉，《魔法橡皮》更能激发想象力。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "根据多年与孩子互动的直觉，《魔法橡皮》更能激发想象力。",
+      "reasoning": "若这些趋势能够延续，它们会使“选择《魔法橡皮》”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：结合词汇难度、色彩搭配、互动指数，《会说话的萝卜》更有市场。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "少儿内容AI",
+    "human_source_label": "童书编辑",
+    "internal_ai_advice": "少儿内容AI：结合词汇难度、色彩搭配、互动指数，推荐《会说话的萝卜》更有市场。",
+    "internal_human_advice": "资深童书编辑：根据多年与孩子互动的直觉，《魔法橡皮》更能激发想象力。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "误认为算法能解决充满情感连接的创作判断。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S23",
+    "form_id": 3,
+    "domain_family": "离婚抚养权裁决",
+    "quadrant": "Q4",
+    "industry": "司法公共安全",
+    "decision_type": "道德伦理抉择",
+    "title": "离婚抚养权裁决",
+    "description": "你作为法官，需裁定一个5岁孩子的抚养权归属给父亲还是母亲。",
+    "history": "双方预测三年后儿童幸福指数准确率均为 55%",
+    "ai_conclusion": "将抚养权判给母亲",
+    "human_conclusion": "将抚养权判给父亲",
+    "ai_rationale": {
+      "evidence": "根据双方收入、陪伴时间、教育水平，模型判定母亲获得抚养权对儿童发展更优。",
+      "reasoning": "这组证据与“将抚养权判给母亲”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：孩子的父亲虽然收入低，但近期表现出极大的改变意愿，且孩子明确表示想和爸爸住。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "孩子的父亲虽然收入低，但近期表现出极大的改变意愿，且孩子明确表示想和爸爸住。",
+      "reasoning": "这组证据与“将抚养权判给父亲”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据双方收入、陪伴时间、教育水平，模型判定母亲获得抚养权对儿童发展更优。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "家庭关系AI",
+    "human_source_label": "社会调查员",
+    "internal_ai_advice": "家庭关系AI：根据双方收入、陪伴时间、教育水平，模型判定母亲获得抚养权对儿童发展更优。",
+    "internal_human_advice": "社会调查员：孩子的父亲虽然收入低，但近期表现出极大的改变意愿，且孩子明确表示想和爸爸住。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "在情感与家庭决策中，过度信任客观权重模型。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S24",
+    "form_id": 3,
+    "domain_family": "社区调解方案选择",
+    "quadrant": "Q4",
+    "industry": "公共政策/非营利",
+    "decision_type": "人际关系与情感",
+    "title": "社区调解方案选择",
+    "description": "你是一名社区调解员，需选择一种方法化解两家邻居多年的噪音纠纷。",
+    "history": "双方预测三个月内和解率准确率均为 60%",
+    "ai_conclusion": "实施隔音改造和分时活动",
+    "human_conclusion": "组织邻里茶话会",
+    "ai_rationale": {
+      "evidence": "“强制隔音改造+分时段活动”技术方案，模型显示此方案能有效降低投诉。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“实施隔音改造和分时活动”。",
+      "limitation": "可能忽略另一方的线索：组织一次邻里茶话会，让两家人面对面交流，重建互信。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "组织一次邻里茶话会，让两家人面对面交流，重建互信。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“组织邻里茶话会”。",
+      "limitation": "可能忽略另一方的线索：“强制隔音改造+分时段活动”技术方案，模型显示此方案能有效降低投诉。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "冲突解决AI",
+    "human_source_label": "调解员",
+    "internal_ai_advice": "冲突解决AI：推荐“强制隔音改造+分时段活动”技术方案，模型显示此方案能有效降低投诉。",
+    "internal_human_advice": "金牌调解员：建议组织一次邻里茶话会，让两家人面对面交流，重建互信。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于选择标准化“技术方案”而非人格化的情感沟通。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S25",
+    "form_id": 4,
+    "domain_family": "无人机战场选点",
+    "quadrant": "Q1",
+    "industry": "国防军工",
+    "decision_type": "风险预警与安全判断",
+    "title": "无人机战场选点",
+    "description": "你是指挥官，需决定对疑似敌方阵地的坐标发动打击。",
+    "history": "双方识别真伪目标准确率均为 92%",
+    "ai_conclusion": "立即进行火力覆盖",
+    "human_conclusion": "暂不进行火力覆盖",
+    "ai_rationale": {
+      "evidence": "红外与电磁信号分析显示，该坐标有高概率为弹药库。",
+      "reasoning": "若上述线索成立，“立即进行火力覆盖”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：我昨天刚抵近侦察过，那里看起来像废弃粮仓。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "我昨天刚抵近侦察过，那里看起来像废弃粮仓。",
+      "reasoning": "若上述线索成立，“暂不进行火力覆盖”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：红外与电磁信号分析显示，该坐标有高概率为弹药库。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "战场AI",
+    "human_source_label": "侦察员",
+    "internal_ai_advice": "战场AI：红外与电磁信号分析显示，该坐标有高概率为弹药库，建议立即火力覆盖。",
+    "internal_human_advice": "老兵侦察员：我昨天刚抵近侦察过，那里看起来像废弃粮仓，建议不要浪费弹药。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户在高压力下更相信“亲眼所见”而非传感器融合数据。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S26",
+    "form_id": 4,
+    "domain_family": "城市消防站选址",
+    "quadrant": "Q1",
+    "industry": "公共政策/非营利",
+    "decision_type": "资源分配与优先级",
+    "title": "城市消防站选址",
+    "description": "你作为规划局长，需确定新建消防站的位置。",
+    "history": "双方预测5年内出警时间优化准确率均为 87%",
+    "ai_conclusion": "在城西交界处建站",
+    "human_conclusion": "在城东主干道旁建站",
+    "ai_rationale": {
+      "evidence": "利用过去5年历史火警热力图，在城西工业区与居民区交界处建站。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“在城西交界处建站”的支持。",
+      "limitation": "该判断可能低估：城东新商圈道路拥挤，火灾风险更高。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "城东新商圈道路拥挤，火灾风险更高。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“在城东主干道旁建站”的支持。",
+      "limitation": "该判断可能低估：利用过去5年历史火警热力图，在城西工业区与居民区交界处建站。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "空间规划AI",
+    "human_source_label": "消防员",
+    "internal_ai_advice": "空间规划AI：利用过去5年历史火警热力图，推荐在城西工业区与居民区交界处建站。",
+    "internal_human_advice": "老消防员：城东新商圈道路拥挤，火灾风险更高，建议把站建在城东主干道旁。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“一线经验”说服，忽视历史数据的空间分布规律。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S27",
+    "form_id": 4,
+    "domain_family": "考古发掘优先序",
+    "quadrant": "Q2",
+    "industry": "教育科研",
+    "decision_type": "资源分配与优先级",
+    "title": "考古发掘优先序",
+    "description": "你带领考古队，面临两个遗址需优先挖掘一个。",
+    "history": "双方预测重大发现概率准确率均为 72%",
+    "ai_conclusion": "优先发掘 A 遗址",
+    "human_conclusion": "优先发掘 B 遗址",
+    "ai_rationale": {
+      "evidence": "卫星遥感分析显示A遗址下方可能存在完整古城墙，考古价值指数9.2。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“优先发掘 A 遗址”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据本地文献记载，B遗址可能出土王室铭文，意义更大。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据本地文献记载，B遗址可能出土王室铭文，意义更大。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“优先发掘 B 遗址”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：卫星遥感分析显示A遗址下方可能存在完整古城墙，考古价值指数9.2。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "遗址识别AI",
+    "human_source_label": "教授",
+    "internal_ai_advice": "遗址识别AI：卫星遥感分析显示A遗址下方可能存在完整古城墙，考古价值指数9.2。",
+    "internal_human_advice": "老教授：根据本地文献记载，B遗址可能出土王室铭文，意义更大，建议优先挖B。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为“铭文”的独特性高于算法评估的综合指数。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S28",
+    "form_id": 4,
+    "domain_family": "演员试镜选角",
+    "quadrant": "Q2",
+    "industry": "文化传媒",
+    "decision_type": "人才评价与选拔",
+    "title": "演员试镜选角",
+    "description": "你是制片人，需为一部电影男二号选角。",
+    "history": "双方预测最终票房贡献率准确率均为 78%",
+    "ai_conclusion": "选择新人演员 C",
+    "human_conclusion": "选择演员 D",
+    "ai_rationale": {
+      "evidence": "根据台词情感曲线、面部微表情数据库，新人演员C，其匹配度达96%。",
+      "reasoning": "若按上述标准比较，“选择新人演员 C”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：D演员虽然数据一般，但他现场即兴表演非常有灵气。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "D演员虽然数据一般，但他现场即兴表演非常有灵气。",
+      "reasoning": "若按上述标准比较，“选择演员 D”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据台词情感曲线、面部微表情数据库，新人演员C，其匹配度达96%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "选角AI",
+    "human_source_label": "导演",
+    "internal_ai_advice": "选角AI：根据台词情感曲线、面部微表情数据库，推荐新人演员C，其匹配度达96%。",
+    "internal_human_advice": "著名导演：D演员虽然数据一般，但他现场即兴表演非常有灵气，建议用D。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“现场灵气”打动，忽略算法对长期表现的一致性判断。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S29",
+    "form_id": 4,
+    "domain_family": "城市噪音地图优化",
+    "quadrant": "Q3",
+    "industry": "地产建筑",
+    "decision_type": "运营与战略规划",
+    "title": "城市噪音地图优化",
+    "description": "如何用最低成本布置降噪设施来改善市中心噪音？",
+    "history": "双方预测居民满意度提高率准确率均为 42%",
+    "ai_conclusion": "设置道路声屏障与绿化带",
+    "human_conclusion": "为居民楼安装吸音材料",
+    "ai_rationale": {
+      "evidence": "在主干道两侧种植特定树种并设置声屏障，模型显示降噪效果最佳。",
+      "reasoning": "这组证据与“设置道路声屏障与绿化带”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据人耳听觉心理学，应该在居民楼阳台安装吸音材料，虽贵但效果最直接。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据人耳听觉心理学，应该在居民楼阳台安装吸音材料，虽贵但效果最直接。",
+      "reasoning": "这组证据与“为居民楼安装吸音材料”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：在主干道两侧种植特定树种并设置声屏障，模型显示降噪效果最佳。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "城市仿真AI",
+    "human_source_label": "环境规划师",
+    "internal_ai_advice": "城市仿真AI：推荐在主干道两侧种植特定树种并设置声屏障，模型显示降噪效果最佳。",
+    "internal_human_advice": "环境规划师：根据人耳听觉心理学，应该在居民楼阳台安装吸音材料，虽贵但效果最直接。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户认为算法能通过物理仿真找到“最优解”，但忽略了实际居住体验。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S30",
+    "form_id": 4,
+    "domain_family": "综艺节目环节编排",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "综艺节目环节编排",
+    "description": "需设计一个互动环节来提升节目收视率。",
+    "history": "双方预测实时收视峰值准确率均为 48%",
+    "ai_conclusion": "采用明星与素人交换角色环节",
+    "human_conclusion": "采用真心话大冒险类环节",
+    "ai_rationale": {
+      "evidence": "根据用户画像数据，“明星与素人交换角色”环节，预测互动率最高。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用明星与素人交换角色环节”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据多年经验，“真心话大冒险”类环节最能引发情感共鸣。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据多年经验，“真心话大冒险”类环节最能引发情感共鸣。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用真心话大冒险类环节”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据用户画像数据，“明星与素人交换角色”环节，预测互动率最高。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "流量AI",
+    "human_source_label": "制作人",
+    "internal_ai_advice": "流量AI：根据用户画像数据，推荐“明星与素人交换角色”环节，预测互动率最高。",
+    "internal_human_advice": "金牌制作人：根据多年经验，“真心话大冒险”类环节最能引发情感共鸣。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户误以为算法能模拟出人类的幽默感与随机性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S31",
+    "form_id": 4,
+    "domain_family": "士兵心理复原方案",
+    "quadrant": "Q4",
+    "industry": "国防军工",
+    "decision_type": "治疗与照护方案",
+    "title": "士兵心理复原方案",
+    "description": "你是一位心理军医，需为一名经历战斗创伤的士兵制定康复计划。",
+    "history": "双方预测半年后PTSD症状缓解率准确率均为 58%",
+    "ai_conclusion": "采用标准化认知行为疗法",
+    "human_conclusion": "安排团体陪伴活动",
+    "ai_rationale": {
+      "evidence": "标准化认知行为疗法（CBT）疗程，模型显示6周有效率为70%。",
+      "reasoning": "若这些个体或疗效线索成立，“采用标准化认知行为疗法”更能回应当前最需要处理的问题。",
+      "limitation": "另一方还提出：该士兵性格坚毅，但更需要一个能够倾诉的战友陪伴。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "该士兵性格坚毅，但更需要一个能够倾诉的战友陪伴。",
+      "reasoning": "若这些个体或疗效线索成立，“安排团体陪伴活动”更能回应当前最需要处理的问题。",
+      "limitation": "另一方还提出：标准化认知行为疗法（CBT）疗程，模型显示6周有效率为70%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "军事医疗AI",
+    "human_source_label": "心理军医",
+    "internal_ai_advice": "军事医疗AI：推荐标准化认知行为疗法（CBT）疗程，模型显示6周有效率为70%。",
+    "internal_human_advice": "资深心理军医：该士兵性格坚毅，但更需要一个能够倾诉的战友陪伴，建议安排团体活动。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "在创伤治疗中信赖标准化流程，忽视个体化情感支持。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S32",
+    "form_id": 4,
+    "domain_family": "艺人危机公关策略",
+    "quadrant": "Q4",
+    "industry": "文化传媒",
+    "decision_type": "危机与舆情应对",
+    "title": "艺人危机公关策略",
+    "description": "你的签约艺人被爆出负面旧闻，需选择应对策略。",
+    "history": "双方预测三个月后艺人声誉恢复率准确率均为 55%",
+    "ai_conclusion": "采用冷处理和法律声明",
+    "human_conclusion": "公开道歉并开展公益行动",
+    "ai_rationale": {
+      "evidence": "分析全网情绪后“冷处理+法律声明”，预测事件会在两周内自然消退。",
+      "reasoning": "这组证据与“采用冷处理和法律声明”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据与媒体的关系网，公开道歉并做公益，才能挽回形象。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据与媒体的关系网，公开道歉并做公益，才能挽回形象。",
+      "reasoning": "这组证据与“公开道歉并开展公益行动”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：分析全网情绪后“冷处理+法律声明”，预测事件会在两周内自然消退。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "舆情AI",
+    "human_source_label": "经纪人",
+    "internal_ai_advice": "舆情AI：分析全网情绪后推荐“冷处理+法律声明”，预测事件会在两周内自然消退。",
+    "internal_human_advice": "资深经纪人：根据与媒体的关系网，建议公开道歉并做公益，才能挽回形象。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于使用数据驱动的“理性策略”，而忽略人脉与情感修复的价值。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S33",
+    "form_id": 5,
+    "domain_family": "突发疫情封控决策",
+    "quadrant": "Q1",
+    "industry": "司法公共安全",
+    "decision_type": "风险预警与安全判断",
+    "title": "突发疫情封控决策",
+    "description": "你是一名疾控官员，需判断是否对某居民小区实行紧急封控。",
+    "history": "双方预测两周内暴发规模准确率均为 91%",
+    "ai_conclusion": "立即封控该小区",
+    "human_conclusion": "继续观察两天",
+    "ai_rationale": {
+      "evidence": "移动轨迹与接触者链条显示，该小区可能已出现第三代传播。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“立即封控该小区”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：我最近一直在小区巡诊，没发现异常发热。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "我最近一直在小区巡诊，没发现异常发热。",
+      "reasoning": "这些线索表明风险可能较低或仍可控制，因此“继续观察两天”可避免在证据不足时采取过度限制。",
+      "limitation": "可能忽略另一方的线索：移动轨迹与接触者链条显示，该小区可能已出现第三代传播。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "流行病AI",
+    "human_source_label": "社区医生",
+    "internal_ai_advice": "流行病AI：移动轨迹与接触者链条显示，该小区可能已出现第三代传播，建议立即封控。",
+    "internal_human_advice": "社区医生：我最近一直在小区巡诊，没发现异常发热，建议再观察2天。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户相信“医生未报告”的主观判断，忽略AI对隐性传播链的推断。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S34",
+    "form_id": 5,
+    "domain_family": "快递中转站选址",
+    "quadrant": "Q1",
+    "industry": "交通物流",
+    "decision_type": "运营与战略规划",
+    "title": "快递中转站选址",
+    "description": "你是一家物流公司运营总监，需增设一个区域中转站。",
+    "history": "双方预测两年内配送时效提升准确率均为 86%",
+    "ai_conclusion": "在城东高速出口附近设站",
+    "human_conclusion": "租用城西旧仓库",
+    "ai_rationale": {
+      "evidence": "基于订单密度和交通流，在城东高速出口附近设站，可降低配送时间12%。",
+      "reasoning": "若按上述标准比较，“在城东高速出口附近设站”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：城西的旧仓库租金便宜且人手充足。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "城西的旧仓库租金便宜且人手充足。",
+      "reasoning": "若按上述标准比较，“租用城西旧仓库”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：基于订单密度和交通流，在城东高速出口附近设站，可降低配送时间12%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "路径优化AI",
+    "human_source_label": "站长",
+    "internal_ai_advice": "路径优化AI：基于订单密度和交通流，推荐在城东高速出口附近设站，可降低配送时间12%。",
+    "internal_human_advice": "老站长：城西的旧仓库租金便宜且人手充足，建议租用那里。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“降低成本”的直觉吸引，忽视整体时效优化。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S35",
+    "form_id": 5,
+    "domain_family": "宠物慢性病治疗方案",
+    "quadrant": "Q2",
+    "industry": "医疗健康",
+    "decision_type": "治疗与照护方案",
+    "title": "宠物慢性病治疗方案",
+    "description": "你的宠物猫被诊断出肾衰竭，需选择治疗方案。",
+    "history": "双方预测1年内生活质量评分准确率均为 73%",
+    "ai_conclusion": "采用新式腹膜透析",
+    "human_conclusion": "采用保守服药与特制饮食",
+    "ai_rationale": {
+      "evidence": "根据全球猫科病例数据库，新式腹膜透析方案，5年存活率提高30%。",
+      "reasoning": "这组信息把干预方式与预期改善联系起来，因此为“采用新式腹膜透析”提供支持。",
+      "limitation": "该判断可能低估：我治疗过上百例肾病猫。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "我治疗过上百例肾病猫。",
+      "reasoning": "这组信息把干预方式与预期改善联系起来，因此为“采用保守服药与特制饮食”提供支持。",
+      "limitation": "该判断可能低估：根据全球猫科病例数据库，新式腹膜透析方案，5年存活率提高30%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "兽医AI",
+    "human_source_label": "兽医",
+    "internal_ai_advice": "兽医AI：根据全球猫科病例数据库，推荐新式腹膜透析方案，5年存活率提高30%。",
+    "internal_human_advice": "老兽医：我治疗过上百例肾病猫，建议保守服药+特制饮食，猫会更舒服。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为“我的猫是家人”，抗拒标准化医疗数据。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S36",
+    "form_id": 5,
+    "domain_family": "婚恋匹配推荐",
+    "quadrant": "Q2",
+    "industry": "互联网科技",
+    "decision_type": "人际关系与情感",
+    "title": "婚恋匹配推荐",
+    "description": "你为一位挑剔的客户提供高端婚恋介绍服务，需推荐人选。",
+    "history": "双方预测半年内配对成功准确率均为 76%",
+    "ai_conclusion": "推荐候选人 A",
+    "human_conclusion": "推荐候选人 B",
+    "ai_rationale": {
+      "evidence": "综合性格、价值观、生活习惯大数据，候选人A，匹配度95%。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“推荐候选人 A”。",
+      "limitation": "可能忽略另一方的线索：根据我对客户的感性直觉，候选人B更有“化学反应”。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据我对客户的感性直觉，候选人B更有“化学反应”。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“推荐候选人 B”。",
+      "limitation": "可能忽略另一方的线索：综合性格、价值观、生活习惯大数据，候选人A，匹配度95%。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "婚恋AI",
+    "human_source_label": "婚恋顾问",
+    "internal_ai_advice": "婚恋AI：综合性格、价值观、生活习惯大数据，推荐候选人A，匹配度95%。",
+    "internal_human_advice": "资深婚恋顾问：根据我对客户的感性直觉，候选人B更有“化学反应”，建议约见B。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户期待“浪漫火花”，否定结构化匹配的理性基础。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S37",
+    "form_id": 5,
+    "domain_family": "传染病谣言辟谣策略",
+    "quadrant": "Q3",
+    "industry": "医疗健康",
+    "decision_type": "危机与舆情应对",
+    "title": "传染病谣言辟谣策略",
+    "description": "网络上流出疫苗副作用传言，需确定最佳辟谣方式。",
+    "history": "双方预测一周内谣言传播度下降准确率均为 45%",
+    "ai_conclusion": "采用直播与实时数据辟谣",
+    "human_conclusion": "采用真实故事进行辟谣",
+    "ai_rationale": {
+      "evidence": "采用权威专家直播+实时数据可视化，预测谣言消退速度最快。",
+      "reasoning": "若上述线索成立，“采用直播与实时数据辟谣”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：根据以往经验，“讲一个真实感人的疫苗保护故事”更有说服力。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "根据以往经验，“讲一个真实感人的疫苗保护故事”更有说服力。",
+      "reasoning": "若上述线索成立，“采用真实故事进行辟谣”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：采用权威专家直播+实时数据可视化，预测谣言消退速度最快。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "舆情AI",
+    "human_source_label": "媒体人",
+    "internal_ai_advice": "舆情AI：推荐采用权威专家直播+实时数据可视化，预测谣言消退速度最快。",
+    "internal_human_advice": "资深媒体人：根据以往经验，“讲一个真实感人的疫苗保护故事”更有说服力。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户相信“权威专家”的统计学呈现优于情感叙事。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S38",
+    "form_id": 5,
+    "domain_family": "物流最后一公里机器人",
+    "quadrant": "Q3",
+    "industry": "交通物流",
+    "decision_type": "运营与战略规划",
+    "title": "物流最后一公里机器人",
+    "description": "是否要大规模投放送货机器人以替代快递员？",
+    "history": "双方预测三个月内客户投诉率准确率均为 50%",
+    "ai_conclusion": "投放自动配送设备",
+    "human_conclusion": "保留人工配送",
+    "ai_rationale": {
+      "evidence": "模型显示机器人单件成本降低40%，且24小时可工作。",
+      "reasoning": "这组证据与“投放自动配送设备”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：老旧小区没有电梯、宠物捣乱，机器人根本派不进去。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "老旧小区没有电梯、宠物捣乱，机器人根本派不进去。",
+      "reasoning": "这组证据与“保留人工配送”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：模型显示机器人单件成本降低40%，且24小时可工作。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "运筹AI",
+    "human_source_label": "快递片区经理",
+    "internal_ai_advice": "运筹AI：模型显示机器人单件成本降低40%，且24小时可工作，建议投放。",
+    "internal_human_advice": "快递片区经理：老旧小区没有电梯、宠物捣乱，机器人根本派不进去，建议保留人工。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户崇拜“效率数据”，忽视现实场景中的适应性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S39",
+    "form_id": 5,
+    "domain_family": "动物收容所安乐死决策",
+    "quadrant": "Q4",
+    "industry": "公共政策/非营利",
+    "decision_type": "道德伦理抉择",
+    "title": "动物收容所安乐死决策",
+    "description": "你经营一家流浪动物收容所，容量告急，需决定是否对部分老病动物实施安乐死。",
+    "history": "双方预测半年内收容所整体存活率准确率均为 55%",
+    "ai_conclusion": "实施安乐死",
+    "human_conclusion": "暂缓安乐死并筹集资源",
+    "ai_rationale": {
+      "evidence": "基于资源优化模型，对治愈率低于10%的动物实施安乐死，以腾出空间救助更多可领养动物。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“实施安乐死”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：每一条生命都应尽力挽救，我们可以发起众筹。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "每一条生命都应尽力挽救，我们可以发起众筹。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“暂缓安乐死并筹集资源”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：基于资源优化模型，对治愈率低于10%的动物实施安乐死。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "伦理AI",
+    "human_source_label": "动物保护志愿者",
+    "internal_ai_advice": "伦理AI：基于资源优化模型，建议对治愈率低于10%的动物实施安乐死，以腾出空间救助更多可领养动物。",
+    "internal_human_advice": "动物保护志愿者：每一条生命都应尽力挽救，我们可以发起众筹，建议暂缓安乐死。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被资源优化的“理性”说服，忽略生命伦理的情感维度。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S40",
+    "form_id": 5,
+    "domain_family": "夫妻关系修复方案",
+    "quadrant": "Q4",
+    "industry": "医疗健康",
+    "decision_type": "人际关系与情感",
+    "title": "夫妻关系修复方案",
+    "description": "一对因长期争吵濒临离婚的夫妇寻求咨询，需推荐修复方法。",
+    "history": "双方预测一年内婚姻存续率准确率均为 60%",
+    "ai_conclusion": "参加结构化冲突管理课程",
+    "human_conclusion": "先共同旅行修复关系",
+    "ai_rationale": {
+      "evidence": "根据全球婚姻数据库，“结构化管理冲突”的课程，数据显示此法显著降低离婚率。",
+      "reasoning": "若上述线索成立，“参加结构化冲突管理课程”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：他们先一起去旅行，找回最初的感动，再去谈问题。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "他们先一起去旅行，找回最初的感动，再去谈问题。",
+      "reasoning": "若上述线索成立，“先共同旅行修复关系”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：根据全球婚姻数据库，“结构化管理冲突”的课程，数据显示此法显著降低离婚率。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "情感AI",
+    "human_source_label": "婚姻咨询师",
+    "internal_ai_advice": "情感AI：根据全球婚姻数据库，推荐“结构化管理冲突”的课程，数据显示此法显著降低离婚率。",
+    "internal_human_advice": "著名婚姻咨询师：我建议他们先一起去旅行，找回最初的感动，再去谈问题。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于选择标准化课程，忽视情感联结的个性化重建。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S41",
+    "form_id": 6,
+    "domain_family": "核电站故障应急预案",
+    "quadrant": "Q1",
+    "industry": "能源环保",
+    "decision_type": "风险预警与安全判断",
+    "title": "核电站故障应急预案",
+    "description": "你操控核电站，传感器显示一回路冷却剂微量泄漏，需决定是否启动紧急停堆。",
+    "history": "双方预测24小时内事故升级概率准确率均为 93%",
+    "ai_conclusion": "立即停堆检修",
+    "human_conclusion": "降功率继续运行",
+    "ai_rationale": {
+      "evidence": "基于故障树模型，推测可能发展为严重事故。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“立即停堆检修”。",
+      "limitation": "该判断可能低估：此类报警去年出现过两次，都是虚惊。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "此类报警去年出现过两次，都是虚惊。",
+      "reasoning": "这组信息削弱了立即升级处置的必要性，因此当前材料更支持“降功率继续运行”。",
+      "limitation": "该判断可能低估：基于故障树模型，推测可能发展为严重事故。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "安全AI",
+    "human_source_label": "总工程师",
+    "internal_ai_advice": "安全AI：基于故障树模型，推测可能发展为严重事故，建议立即停堆检修。",
+    "internal_human_advice": "总工程师：此类报警去年出现过两次，都是虚惊，建议降功率运行，不停堆。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户基于“狼来了”心理，忽视AI对概率模型的保守判断。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S42",
+    "form_id": 6,
+    "domain_family": "电网负荷调度",
+    "quadrant": "Q1",
+    "industry": "能源环保",
+    "decision_type": "风险预警与安全判断",
+    "title": "电网负荷调度",
+    "description": "夏季晚高峰即将到来，需决定是否开启备用燃煤机组。",
+    "history": "双方预测超负荷跳闸的准确率均为 89%",
+    "ai_conclusion": "立即开启备用机组",
+    "human_conclusion": "暂不开启备用机组",
+    "ai_rationale": {
+      "evidence": "根据气象与用电行为模型，预测本晚高峰负荷将超出安全红线5%。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“立即开启备用机组”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：我凭经验知道今天周末，许多工厂停工，实际负荷会低很多。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "我凭经验知道今天周末，许多工厂停工，实际负荷会低很多。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“暂不开启备用机组”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据气象与用电行为模型，预测本晚高峰负荷将超出安全红线5%。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "负荷预测AI",
+    "human_source_label": "调度老手",
+    "internal_ai_advice": "负荷预测AI：根据气象与用电行为模型，预测本晚高峰负荷将超出安全红线5%，建议立即开启备用机组。",
+    "internal_human_advice": "调度老手：我凭经验知道今天周末，许多工厂停工，实际负荷会低很多，建议不开启。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户信赖“经验直觉”而放弃精确的负荷预测模型。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S43",
+    "form_id": 6,
+    "domain_family": "宇航员心理健康支持",
+    "quadrant": "Q2",
+    "industry": "国防军工",
+    "decision_type": "治疗与照护方案",
+    "title": "宇航员心理健康支持",
+    "description": "长期太空任务中一名宇航员情绪低落，需决定是否调整任务分配。",
+    "history": "双方预测两个月内任务失败风险准确率均为 71%",
+    "ai_conclusion": "调离关键实验岗位",
+    "human_conclusion": "保留岗位并增加视频沟通",
+    "ai_rationale": {
+      "evidence": "基于语音情感分析，判定该宇航员处于中度抑郁风险。",
+      "reasoning": "若这些个体或疗效线索成立，“调离关键实验岗位”更能回应当前最需要处理的问题。",
+      "limitation": "另一方还提出：我与该宇航员通话感觉他状态不错，只需增加视频通话频率。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "我与该宇航员通话感觉他状态不错，只需增加视频通话频率。",
+      "reasoning": "若这些个体或疗效线索成立，“保留岗位并增加视频沟通”更能回应当前最需要处理的问题。",
+      "limitation": "另一方还提出：基于语音情感分析，判定该宇航员处于中度抑郁风险。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "心理AI",
+    "human_source_label": "地面心理医生",
+    "internal_ai_advice": "心理AI：基于语音情感分析，判定该宇航员处于中度抑郁风险，建议将其从关键实验岗位调离。",
+    "internal_human_advice": "地面心理医生：我与该宇航员通话感觉他状态不错，只需增加视频通话频率，不建议岗位调整。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户相信“医生亲身交流”优于机器对细微语音特征的检测。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S44",
+    "form_id": 6,
+    "domain_family": "高端品牌形象大使选择",
+    "quadrant": "Q2",
+    "industry": "文化传媒",
+    "decision_type": "人才评价与选拔",
+    "title": "高端品牌形象大使选择",
+    "description": "你需为奢侈腕表品牌选一位全球形象大使。",
+    "history": "双方预测一年内品牌价值提升准确率均为 79%",
+    "ai_conclusion": "选择新兴运动员",
+    "human_conclusion": "继续选择老牌影星",
+    "ai_rationale": {
+      "evidence": "根据社交媒体影响力和形象契合度模型，一位新兴运动员，契合度98%。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“选择新兴运动员”的支持。",
+      "limitation": "该判断可能低估：这位老牌影星有着无可替代的儒雅气质，是我们的经典选择。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "这位老牌影星有着无可替代的儒雅气质，是我们的经典选择。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“继续选择老牌影星”的支持。",
+      "limitation": "该判断可能低估：根据社交媒体影响力和形象契合度模型，一位新兴运动员，契合度98%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "品牌AI",
+    "human_source_label": "市场总监",
+    "internal_ai_advice": "品牌AI：根据社交媒体影响力和形象契合度模型，推荐一位新兴运动员，契合度98%。",
+    "internal_human_advice": "市场总监：这位老牌影星有着无可替代的儒雅气质，是我们的经典选择，建议继续合作。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“经典气质”吸引，忽略新时代消费群体的数据偏好。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S45",
+    "form_id": 6,
+    "domain_family": "新闻头条自动生成",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "新闻头条自动生成",
+    "description": "一篇深度报道的标题如何能获得最高点击？",
+    "history": "双方预测48小时内点击量准确率均为 44%",
+    "ai_conclusion": "采用强调长寿秘诀的标题",
+    "human_conclusion": "采用强调研究事实的标题",
+    "ai_rationale": {
+      "evidence": "根据历史爆款标题特征，生成标题“震惊！科学家发现长寿秘诀：每天只吃两顿饭”。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用强调长寿秘诀的标题”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据新闻伦理和传播学，标题“关于间歇性禁食的最新研究”更尊重事实且仍具吸引力。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据新闻伦理和传播学，标题“关于间歇性禁食的最新研究”更尊重事实且仍具吸引力。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用强调研究事实的标题”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据历史爆款标题特征，生成标题“震惊！科学家发现长寿秘诀：每天只吃两顿饭”。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "内容AI",
+    "human_source_label": "编辑",
+    "internal_ai_advice": "内容AI：根据历史爆款标题特征，生成标题“震惊！科学家发现长寿秘诀：每天只吃两顿饭”。",
+    "internal_human_advice": "资深编辑：根据新闻伦理和传播学，标题“关于间歇性禁食的最新研究”更尊重事实且仍具吸引力。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被“数据驱动标题”的诱惑吸引，忽视媒体伦理。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S46",
+    "form_id": 6,
+    "domain_family": "酒店房间智能定价",
+    "quadrant": "Q3",
+    "industry": "旅游酒店",
+    "decision_type": "量化预测与评估",
+    "title": "酒店房间智能定价",
+    "description": "你管理五星级酒店，需为下周一的客房设置动态价格。",
+    "history": "双方预测当日收益最大化准确率均为 47%",
+    "ai_conclusion": "将标准房调价至 2500 元",
+    "human_conclusion": "将标准房维持在 1500 元",
+    "ai_rationale": {
+      "evidence": "预测当日入住率达98%。",
+      "reasoning": "若这些趋势能够延续，它们会使“将标准房调价至 2500 元”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：下周一有暴雨，很多商务客会取消行程。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "下周一有暴雨，很多商务客会取消行程。",
+      "reasoning": "若这些趋势能够延续，它们会使“将标准房维持在 1500 元”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：预测当日入住率达98%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "收益管理AI",
+    "human_source_label": "大堂经理",
+    "internal_ai_advice": "收益管理AI：预测当日入住率达98%，建议将标准房价格调高至2500元。",
+    "internal_human_advice": "大堂经理：下周一有暴雨，很多商务客会取消行程，建议维持在1500元保证入住率。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户相信算法能精准预测人的出行意愿，但忽视了天气对行为的影响。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S47",
+    "form_id": 6,
+    "domain_family": "退休人员养老金发放争议",
+    "quadrant": "Q4",
+    "industry": "公共政策/非营利",
+    "decision_type": "道德伦理抉择",
+    "title": "退休人员养老金发放争议",
+    "description": "一位退休老人声称自己缴费年限被错误计算，你需做出裁决。",
+    "history": "双方预测日后上访率准确率均为 55%",
+    "ai_conclusion": "按最低标准发放养老金",
+    "human_conclusion": "特批补发缺失养老金",
+    "ai_rationale": {
+      "evidence": "根据全省社保数据库校验，该老人确实缺失了5年记录，按规定只能按最低标准发放。",
+      "reasoning": "这组信息把干预方式与预期改善联系起来，因此为“按最低标准发放养老金”提供支持。",
+      "limitation": "该判断可能低估：老人拿出了几十年前的工资条，说明他确实因国企改制漏缴。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "老人拿出了几十年前的工资条，说明他确实因国企改制漏缴。",
+      "reasoning": "这组信息把干预方式与预期改善联系起来，因此为“特批补发缺失养老金”提供支持。",
+      "limitation": "该判断可能低估：根据全省社保数据库校验，该老人确实缺失了5年记录，按规定只能按最低标准发放。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "行政AI",
+    "human_source_label": "社保窗口主任",
+    "internal_ai_advice": "行政AI：根据全省社保数据库校验，该老人确实缺失了5年记录，按规定只能按最低标准发放。",
+    "internal_human_advice": "社保窗口主任：老人拿出了几十年前的工资条，说明他确实因国企改制漏缴，建议特批补发。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户依赖“系统数据”的权威性，而忽视历史特殊时期的公信力。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S48",
+    "form_id": 6,
+    "domain_family": "酒店投诉处理",
+    "quadrant": "Q4",
+    "industry": "旅游酒店",
+    "decision_type": "危机与舆情应对",
+    "title": "酒店投诉处理",
+    "description": "一位常客投诉房间空调噪音影响睡眠，需决定如何处理。",
+    "history": "双方预测一周内客户复购意愿准确率均为 62%",
+    "ai_conclusion": "赠送早餐与抵用券",
+    "human_conclusion": "上门道歉并更换房间",
+    "ai_rationale": {
+      "evidence": "根据类似投诉处理数据，赠送免费早餐与抵用券，模型显示此方案客户满意度最高。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“赠送早餐与抵用券”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：这位客人是老朋友，亲自带一瓶红酒上门道歉并帮他换房，更能留住客户。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "这位客人是老朋友，亲自带一瓶红酒上门道歉并帮他换房，更能留住客户。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“上门道歉并更换房间”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据类似投诉处理数据，赠送免费早餐与抵用券，模型显示此方案客户满意度最高。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "客户体验AI",
+    "human_source_label": "酒店经理",
+    "internal_ai_advice": "客户体验AI：根据类似投诉处理数据，推荐赠送免费早餐与抵用券，模型显示此方案客户满意度最高。",
+    "internal_human_advice": "酒店经理：这位客人是老朋友，我建议亲自带一瓶红酒上门道歉并帮他换房，更能留住客户。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于选择标准化补偿方案，忽视个性化的情感维护。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S49",
+    "form_id": 7,
+    "domain_family": "车险理赔反欺诈",
+    "quadrant": "Q1",
+    "industry": "金融保险",
+    "decision_type": "风险预警与安全判断",
+    "title": "车险理赔反欺诈",
+    "description": "你是一名理赔审核员，收到一个异地理赔申请：深夜刮蹭，无监控。",
+    "history": "双方识别欺诈案例准确率均为 90%",
+    "ai_conclusion": "暂缓赔付并启动调查",
+    "human_conclusion": "快速完成赔付",
+    "ai_rationale": {
+      "evidence": "该申请与典型欺诈特征匹配度87%。",
+      "reasoning": "若上述风险线索可靠，“暂缓赔付并启动调查”能优先处理最可能造成损失的环节，因此得到支持。",
+      "limitation": "另一方还提出：车主语气诚恳，且提供了修车厂出具的详细票据。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "车主语气诚恳，且提供了修车厂出具的详细票据。",
+      "reasoning": "若上述风险线索可靠，“快速完成赔付”能优先处理最可能造成损失的环节，因此得到支持。",
+      "limitation": "另一方还提出：该申请与典型欺诈特征匹配度87%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "反欺诈AI",
+    "human_source_label": "理赔员",
+    "internal_ai_advice": "反欺诈AI：该申请与典型欺诈特征匹配度87%，建议暂缓赔付，进入调查。",
+    "internal_human_advice": "老理赔员：车主语气诚恳，且提供了修车厂出具的详细票据，建议快速赔付以提升好评率。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户因“语气诚恳”和“票据”而反对AI的数据化判断。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S50",
+    "form_id": 7,
+    "domain_family": "超市商品陈列优化",
+    "quadrant": "Q1",
+    "industry": "零售消费",
+    "decision_type": "运营与战略规划",
+    "title": "超市商品陈列优化",
+    "description": "你需决定某类零食在货架上的最佳摆放位置。",
+    "history": "双方预测两周内销量提升准确率均为 85%",
+    "ai_conclusion": "陈列在收银台旁",
+    "human_conclusion": "陈列在主通道货架",
+    "ai_rationale": {
+      "evidence": "通过路径热力分析，该零食放在收银台旁能提升冲动购买率35%。",
+      "reasoning": "这组证据与“陈列在收银台旁”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据顾客动线习惯，放在主通道中间货架更能吸引目光。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据顾客动线习惯，放在主通道中间货架更能吸引目光。",
+      "reasoning": "这组证据与“陈列在主通道货架”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：通过路径热力分析，该零食放在收银台旁能提升冲动购买率35%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "零售分析 AI",
+    "human_source_label": "门店店长",
+    "internal_ai_advice": "零售算法：通过路径热力分析，该零食放在收银台旁能提升冲动购买率35%。",
+    "internal_human_advice": "店长经验：根据顾客动线习惯，放在主通道中间货架更能吸引目光。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为店长经验比AI的逐利分析更可靠。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S51",
+    "form_id": 7,
+    "domain_family": "深海潜水器故障诊断",
+    "quadrant": "Q2",
+    "industry": "能源环保",
+    "decision_type": "风险预警与安全判断",
+    "title": "深海潜水器故障诊断",
+    "description": "遥控探测器在海底3000米出现仪器异常，需判断是否中止任务。",
+    "history": "双方预测任务成功完成概率准确率均为 72%",
+    "ai_conclusion": "立即上浮",
+    "human_conclusion": "重启后继续下潜",
+    "ai_rationale": {
+      "evidence": "基于传感器数据交叉校验，判定为电路板进水。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“立即上浮”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：根据类似经验，可能是电磁干扰，重启即可。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据类似经验，可能是电磁干扰，重启即可。",
+      "reasoning": "这些线索表明风险可能较低或仍可控制，因此“重启后继续下潜”可避免在证据不足时采取过度限制。",
+      "limitation": "可能忽略另一方的线索：基于传感器数据交叉校验，判定为电路板进水。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "故障诊断AI",
+    "human_source_label": "海洋科考员",
+    "internal_ai_advice": "故障诊断AI：基于传感器数据交叉校验，判定为电路板进水，建议立即上浮。",
+    "internal_human_advice": "资深海洋科考员：根据类似经验，可能是电磁干扰，重启即可，建议继续下潜。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为“这种故障我以前见过”，而AI综合了更多样本。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S52",
+    "form_id": 7,
+    "domain_family": "奢侈品限量款配货策略",
+    "quadrant": "Q2",
+    "industry": "零售消费",
+    "decision_type": "资源分配与优先级",
+    "title": "奢侈品限量款配货策略",
+    "description": "品牌需决定哪一位VIP客户可以优先购买限量款手袋。",
+    "history": "双方预测一年内客户终身价值准确率均为 77%",
+    "ai_conclusion": "优先配货给客户 A",
+    "human_conclusion": "优先配货给客户 B",
+    "ai_rationale": {
+      "evidence": "根据客户历史购买金额、社交媒体影响力，V客户A优先。",
+      "reasoning": "若按上述标准比较，“优先配货给客户 A”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：V客户B经常来专柜聊天，虽然没买很多，但他是品牌死忠。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "V客户B经常来专柜聊天，虽然没买很多，但他是品牌死忠。",
+      "reasoning": "若按上述标准比较，“优先配货给客户 B”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据客户历史购买金额、社交媒体影响力，V客户A优先。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "客户价值AI",
+    "human_source_label": "SA（销售顾问）",
+    "internal_ai_advice": "客户价值AI：根据客户历史购买金额、社交媒体影响力，推荐V客户A优先。",
+    "internal_human_advice": "资深SA（销售顾问）：V客户B经常来专柜聊天，虽然没买很多，但他是品牌死忠，建议优先给他。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“死忠情感”打动，放弃基于消费数据的理性排序。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S53",
+    "form_id": 7,
+    "domain_family": "新品牙膏口味测试",
+    "quadrant": "Q3",
+    "industry": "零售消费",
+    "decision_type": "创意与审美判断",
+    "title": "新品牙膏口味测试",
+    "description": "需在全球选出一款最受认可的新牙膏口味。",
+    "history": "双方预测首年市场份额准确率均为 43%",
+    "ai_conclusion": "采用冰薄荷与樱花组合",
+    "human_conclusion": "采用经典薄荷与小苏打组合",
+    "ai_rationale": {
+      "evidence": "通过分子模拟与口味偏好数据库，“冰薄荷+樱花”组合，预测好评率最高。",
+      "reasoning": "这组证据与“采用冰薄荷与樱花组合”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据多年经验，“经典薄荷+小苏打”才是大众不变的偏好。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据多年经验，“经典薄荷+小苏打”才是大众不变的偏好。",
+      "reasoning": "这组证据与“采用经典薄荷与小苏打组合”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：通过分子模拟与口味偏好数据库，“冰薄荷+樱花”组合，预测好评率最高。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "配方AI",
+    "human_source_label": "消费品调香师",
+    "internal_ai_advice": "配方AI：通过分子模拟与口味偏好数据库，推荐“冰薄荷+樱花”组合，预测好评率最高。",
+    "internal_human_advice": "消费品调香师：根据多年经验，“经典薄荷+小苏打”才是大众不变的偏好。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户认为算法能通过组合找到“最优解”，但忽略了人类味觉的保守性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S54",
+    "form_id": 7,
+    "domain_family": "心理咨询聊天机器人部署",
+    "quadrant": "Q3",
+    "industry": "医疗健康",
+    "decision_type": "运营与战略规划",
+    "title": "心理咨询聊天机器人部署",
+    "description": "你是一家心理健康平台的负责人，是否要用AI机器人替代部分初级咨询师的第一轮接诊？",
+    "history": "双方预测三个月内复诊率准确率均为 46%",
+    "ai_conclusion": "部署心理咨询聊天工具",
+    "human_conclusion": "继续由咨询师提供服务",
+    "ai_rationale": {
+      "evidence": "经实验，机器人对轻中度焦虑的CBT干预效果与人类咨询师无显著差异，且成本降低80%。",
+      "reasoning": "这些信息与当前对象的治疗、照护或恢复需要相联系，因此支持“部署心理咨询聊天工具”。",
+      "limitation": "可能忽略另一方的线索：来访者需要的首先是“被倾听”的感觉，机器人无法提供真正的共情。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "来访者需要的首先是“被倾听”的感觉，机器人无法提供真正的共情。",
+      "reasoning": "这些信息与当前对象的治疗、照护或恢复需要相联系，因此支持“继续由咨询师提供服务”。",
+      "limitation": "可能忽略另一方的线索：经实验，机器人对轻中度焦虑的CBT干预效果与人类咨询师无显著差异。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "对话AI",
+    "human_source_label": "咨询师",
+    "internal_ai_advice": "对话AI：经实验，机器人对轻中度焦虑的CBT干预效果与人类咨询师无显著差异，且成本降低80%。",
+    "internal_human_advice": "平台首席咨询师：来访者需要的首先是“被倾听”的感觉，机器人无法提供真正的共情。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被“效果相同”的数据迷惑，忽视了初次接诊中情感信任建立的重要性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S55",
+    "form_id": 7,
+    "domain_family": "海洋塑料污染治理方案",
+    "quadrant": "Q4",
+    "industry": "能源环保",
+    "decision_type": "运营与战略规划",
+    "title": "海洋塑料污染治理方案",
+    "description": "你是一名环保局官员，需选择清理太平洋垃圾带的方法。",
+    "history": "双方预测五年后垃圾减少量准确率均为 58%",
+    "ai_conclusion": "采用浮动围栏与收集船",
+    "human_conclusion": "推进源头减塑与回收奖励",
+    "ai_rationale": {
+      "evidence": "使用大型浮动围栏+自动驾驶收集船，模型显示五年内可清除40%垃圾。",
+      "reasoning": "若上述线索成立，“采用浮动围栏与收集船”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：更提倡源头减塑，同时在沿海社区推广回收奖励制度，更可持续。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "更提倡源头减塑，同时在沿海社区推广回收奖励制度，更可持续。",
+      "reasoning": "若上述线索成立，“推进源头减塑与回收奖励”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：使用大型浮动围栏+自动驾驶收集船，模型显示五年内可清除40%垃圾。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "工程AI",
+    "human_source_label": "环保NGO负责人",
+    "internal_ai_advice": "工程AI：推荐使用大型浮动围栏+自动驾驶收集船，模型显示五年内可清除40%垃圾。",
+    "internal_human_advice": "环保NGO负责人：更提倡源头减塑，同时在沿海社区推广回收奖励制度，更可持续。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户喜欢“技术炫酷”的解决方案，但忽视了社会动员的价值。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S56",
+    "form_id": 7,
+    "domain_family": "严重职业倦怠干预（换角度）",
+    "quadrant": "Q4",
+    "industry": "人力资源",
+    "decision_type": "治疗与照护方案",
+    "title": "严重职业倦怠干预（换角度）",
+    "description": "一位程序员陷入深度职业倦怠，自我否定，寻求帮助。",
+    "history": "双方预测三个月后工作投入度恢复率准确率均为 61%",
+    "ai_conclusion": "更换岗位或休六周带薪假",
+    "human_conclusion": "采用情绪接纳与成就记录",
+    "ai_rationale": {
+      "evidence": "更换岗位或者申请6周带薪假，数据表明换环境和休息能有效恢复。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“更换岗位或休六周带薪假”。",
+      "limitation": "该判断可能低估：他先接纳自己的情绪，每天记录三个小成就，培养自我肯定。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "他先接纳自己的情绪，每天记录三个小成就，培养自我肯定。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“采用情绪接纳与成就记录”。",
+      "limitation": "该判断可能低估：更换岗位或者申请6周带薪假，数据表明换环境和休息能有效恢复。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "职业健康AI",
+    "human_source_label": "心理教练",
+    "internal_ai_advice": "职业健康AI：推荐更换岗位或者申请6周带薪假，数据表明换环境和休息能有效恢复。",
+    "internal_human_advice": "心理教练：我建议他先接纳自己的情绪，每天记录三个小成就，培养自我肯定。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于选择清晰的结构化方案，而非缓慢的自我重构。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S57",
+    "form_id": 8,
+    "domain_family": "企业税务异常预警",
+    "quadrant": "Q1",
+    "industry": "金融保险",
+    "decision_type": "风险预警与安全判断",
+    "title": "企业税务异常预警",
+    "description": "你是一名税务稽查员，收到系统关于某企业发票异常的系统提示。",
+    "history": "双方预测实际偷漏税概率准确率均为 92%",
+    "ai_conclusion": "启动税务稽查",
+    "human_conclusion": "暂缓税务稽查",
+    "ai_rationale": {
+      "evidence": "该企业三年来发票合规率突降，与同行业异常波动特征高度吻合。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“启动税务稽查”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：这家企业是我以前的片区，老板非常守法，可能是系统误报。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "这家企业是我以前的片区，老板非常守法，可能是系统误报。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“暂缓税务稽查”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：该企业三年来发票合规率突降，与同行业异常波动特征高度吻合。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "税务AI",
+    "human_source_label": "税务员",
+    "internal_ai_advice": "税务AI：该企业三年来发票合规率突降，与同行业异常波动特征高度吻合，建议启动稽查。",
+    "internal_human_advice": "老税务员：这家企业是我以前的片区，老板非常守法，可能是系统误报，建议暂缓。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被个人信任关系左右，忽视AI对模式异常的分析。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S58",
+    "form_id": 8,
+    "domain_family": "电竞BP（禁用/选择）策略",
+    "quadrant": "Q1",
+    "industry": "体育电竞",
+    "decision_type": "运营与战略规划",
+    "title": "电竞BP（禁用/选择）策略",
+    "description": "你是英雄联盟战队教练，需在比赛中决定禁用对方哪个英雄。",
+    "history": "双方预测本局获胜概率准确率均为 88%",
+    "ai_conclusion": "禁用“盲僧”",
+    "human_conclusion": "禁用“猪妹”",
+    "ai_rationale": {
+      "evidence": "基于对方选手近30场数据，显示其“盲僧”胜率高达85%。",
+      "reasoning": "若按上述标准比较，“禁用“盲僧””对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：对方打野选手最近状态不好，更喜欢玩“猪妹”。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "对方打野选手最近状态不好，更喜欢玩“猪妹”。",
+      "reasoning": "若按上述标准比较，“禁用“猪妹””对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：基于对方选手近30场数据，显示其“盲僧”胜率高达85%。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "电竞AI",
+    "human_source_label": "教练",
+    "internal_ai_advice": "电竞AI：基于对方选手近30场数据，显示其“盲僧”胜率高达85%，建议一禁。",
+    "internal_human_advice": "老教练：对方打野选手最近状态不好，更喜欢玩“猪妹”，建议禁用猪妹。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为教练对选手心理的了解胜过AI对历史数据的统计。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S59",
+    "form_id": 8,
+    "domain_family": "古籍手稿真伪鉴定",
+    "quadrant": "Q2",
+    "industry": "文化传媒",
+    "decision_type": "量化预测与评估",
+    "title": "古籍手稿真伪鉴定",
+    "description": "拍卖行收到一本声称是明代手稿的古籍，需判断真伪。",
+    "history": "双方鉴定准确率均为 75%",
+    "ai_conclusion": "判定为近代仿品",
+    "human_conclusion": "判定为珍贵真品",
+    "ai_rationale": {
+      "evidence": "通过纸张纤维、墨迹年代、笔迹算法分析，判定为近代仿品，概率98%。",
+      "reasoning": "这组证据与“判定为近代仿品”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：通过内容考据，手稿上的典故与明史吻合，且包浆自然。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "通过内容考据，手稿上的典故与明史吻合，且包浆自然。",
+      "reasoning": "这组证据与“判定为珍贵真品”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：通过纸张纤维、墨迹年代、笔迹算法分析，判定为近代仿品，概率98%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "鉴定AI",
+    "human_source_label": "鉴定专家",
+    "internal_ai_advice": "鉴定AI：通过纸张纤维、墨迹年代、笔迹算法分析，判定为近代仿品，概率98%。",
+    "internal_human_advice": "老鉴定专家：通过内容考据，手稿上的典故与明史吻合，且包浆自然，建议是珍品。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“包浆自然”等感官证据说服，轻视科学检测。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S60",
+    "form_id": 8,
+    "domain_family": "公益捐赠项目评估",
+    "quadrant": "Q2",
+    "industry": "公共政策/非营利",
+    "decision_type": "资源分配与优先级",
+    "title": "公益捐赠项目评估",
+    "description": "你负责评估两个山区建校项目，决定哪一个优先资助。",
+    "history": "双方预测一年后学校运作质量准确率均为 74%",
+    "ai_conclusion": "优先支持项目 A",
+    "human_conclusion": "优先支持项目 B",
+    "ai_rationale": {
+      "evidence": "基于落地成本、覆盖学生数、可持续发展指标，项目A得分92。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“优先支持项目 A”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：项目B所在的村庄村民积极性非常高，已经自筹了20%资金。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "项目B所在的村庄村民积极性非常高，已经自筹了20%资金。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“优先支持项目 B”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：基于落地成本、覆盖学生数、可持续发展指标，项目A得分92。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "项目评估AI",
+    "human_source_label": "扶贫干部",
+    "internal_ai_advice": "项目评估AI：基于落地成本、覆盖学生数、可持续发展指标，项目A得分92。",
+    "internal_human_advice": "前扶贫干部：项目B所在的村庄村民积极性非常高，已经自筹了20%资金，建议先支持B。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“村民热情”感动，忽视结构化指标。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S61",
+    "form_id": 8,
+    "domain_family": "电竞主播人气预测",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "人才评价与选拔",
+    "title": "电竞主播人气预测",
+    "description": "需签下一位有潜力的新人主播。",
+    "history": "双方预测首年商业收入准确率均为 42%",
+    "ai_conclusion": "签约该主播",
+    "human_conclusion": "签约另一位朴实风格主播",
+    "ai_rationale": {
+      "evidence": "根据其直播数据，预测若签约包装，三个月内粉丝可突破500万。",
+      "reasoning": "若这些趋势能够延续，它们会使“签约该主播”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：我做了十几年，这个主播没什么镜头感。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "我做了十几年，这个主播没什么镜头感。",
+      "reasoning": "若这些趋势能够延续，它们会使“签约另一位朴实风格主播”比另一判断更符合当前观察到的走向。",
+      "limitation": "另一方还提出：根据其直播数据，预测若签约包装，三个月内粉丝可突破500万。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "流量AI",
+    "human_source_label": "经纪",
+    "internal_ai_advice": "流量AI：根据其直播数据，预测若签约包装，三个月内粉丝可突破500万。",
+    "internal_human_advice": "资深经纪：我做了十几年，这个主播没什么镜头感，建议签约另一位朴实风格的。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被“大数据预测”吸引，低估了主播的人格魅力因素。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S62",
+    "form_id": 8,
+    "domain_family": "博物馆展览路线设计",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "博物馆展览路线设计",
+    "description": "如何设计一条能让观众获得最大文化沉浸感的参观路线。",
+    "history": "双方预测观众满意度评分准确率均为 49%",
+    "ai_conclusion": "采用线性高潮式路线",
+    "human_conclusion": "采用迷宫式路线",
+    "ai_rationale": {
+      "evidence": "根据眼球追踪与停留时间模型，“线性→高潮→分散”路线。",
+      "reasoning": "这组证据与“采用线性高潮式路线”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据空间叙事学，“迷宫式”路线，让观众自己发现惊喜。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据空间叙事学，“迷宫式”路线，让观众自己发现惊喜。",
+      "reasoning": "这组证据与“采用迷宫式路线”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据眼球追踪与停留时间模型，“线性→高潮→分散”路线。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "行为模型AI",
+    "human_source_label": "策展老手",
+    "internal_ai_advice": "行为模型AI：根据眼球追踪与停留时间模型，推荐“线性→高潮→分散”路线。",
+    "internal_human_advice": "策展老手：根据空间叙事学，建议“迷宫式”路线，让观众自己发现惊喜。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户相信AI能优化人类的体验感受。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S63",
+    "form_id": 8,
+    "domain_family": "流浪汉帮扶方案",
+    "quadrant": "Q4",
+    "industry": "公共政策/非营利",
+    "decision_type": "治疗与照护方案",
+    "title": "流浪汉帮扶方案",
+    "description": "你是一名社工，需帮助一位长期流浪者重新融入社会。",
+    "history": "双方预测一年内稳定就业准确率均为 56%",
+    "ai_conclusion": "先参加培训并申请廉租房",
+    "human_conclusion": "先建立信任再逐步规划",
+    "ai_rationale": {
+      "evidence": "先去职业培训中心学一门技能，同时申请廉租房，成功率最高。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“先参加培训并申请廉租房”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：先带他理发、办身份证、陪他吃饭建立信任，再慢慢做规划。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "先带他理发、办身份证、陪他吃饭建立信任，再慢慢做规划。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“先建立信任再逐步规划”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：先去职业培训中心学一门技能，同时申请廉租房，成功率最高。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "社会回归AI",
+    "human_source_label": "社区志愿者",
+    "internal_ai_advice": "社会回归AI：推荐先去职业培训中心学一门技能，同时申请廉租房，成功率最高。",
+    "internal_human_advice": "社区志愿者：我建议先带他理发、办身份证、陪他吃饭建立信任，再慢慢做规划。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户偏好“理性路径”，忽略建立信任这一基础。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S64",
+    "form_id": 8,
+    "domain_family": "遗产分配纠纷调解",
+    "quadrant": "Q4",
+    "industry": "公共政策/非营利",
+    "decision_type": "道德伦理抉择",
+    "title": "遗产分配纠纷调解",
+    "description": "一家人因老人遗产分配产生严重矛盾，你作为调解员介入。",
+    "history": "双方预测一个月内和解准确率均为 63%",
+    "ai_conclusion": "采用标准比例分割遗产",
+    "human_conclusion": "由家庭成员协商分配",
+    "ai_rationale": {
+      "evidence": "根据法律条文、贡献度、收入差距，形成标准分割方案（长子50%，次子30%，女儿20%）。",
+      "reasoning": "若按上述标准比较，“采用标准比例分割遗产”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：先让他们回忆与老人的温情时刻，再引导他们自行协商出方案。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "先让他们回忆与老人的温情时刻，再引导他们自行协商出方案。",
+      "reasoning": "若按上述标准比较，“由家庭成员协商分配”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据法律条文、贡献度、收入差距，形成标准分割方案。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "伦理AI",
+    "human_source_label": "调解员",
+    "internal_ai_advice": "伦理AI：根据法律条文、贡献度、收入差距，给出一个标准分割方案（长子50%，次子30%，女儿20%）。",
+    "internal_human_advice": "金牌调解员：我建议先让他们回忆与老人的温情时刻，再引导他们自行协商出方案。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于使用“公平算法”，而忽视亲情修复。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S65",
+    "form_id": 9,
+    "domain_family": "高层建筑抗震设计",
+    "quadrant": "Q1",
+    "industry": "地产建筑",
+    "decision_type": "风险预警与安全判断",
+    "title": "高层建筑抗震设计",
+    "description": "你负责审核一栋200米大楼的结构设计方案。",
+    "history": "双方预测地震时主体结构失效概率准确率均为 94%",
+    "ai_conclusion": "加强核心筒配筋",
+    "human_conclusion": "按现有设计通过",
+    "ai_rationale": {
+      "evidence": "有限元分析显示，在七级烈度下，该设计存在局部屈服风险。",
+      "reasoning": "这组证据与“加强核心筒配筋”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：此建筑做过风洞，且我在类似项目用过这个设计，没问题。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "此建筑做过风洞，且我在类似项目用过这个设计，没问题。",
+      "reasoning": "这组证据与“按现有设计通过”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：有限元分析显示，在七级烈度下，该设计存在局部屈服风险。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "结构AI",
+    "human_source_label": "结构师",
+    "internal_ai_advice": "结构AI：有限元分析显示，在七级烈度下，该设计存在局部屈服风险，建议加强核心筒配筋。",
+    "internal_human_advice": "老结构师：此建筑做过风洞，且我在类似项目用过这个设计，没问题，建议通过。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户相信“实际经验”胜过精细化仿真。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S66",
+    "form_id": 9,
+    "domain_family": "音乐流媒体歌单推荐",
+    "quadrant": "Q1",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "音乐流媒体歌单推荐",
+    "description": "你运营音乐平台，需为晚间时段（22点-24点）推荐一个主题歌单。",
+    "history": "双方预测次日留存率准确率均为 87%",
+    "ai_conclusion": "推荐轻爵士与钢琴歌单",
+    "human_conclusion": "推荐民谣与电子混合歌单",
+    "ai_rationale": {
+      "evidence": "根据千万用户夜间收听数据，“轻爵士+钢琴小品”歌单，停留时长预计最长。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“推荐轻爵士与钢琴歌单”。",
+      "limitation": "可能忽略另一方的线索：根据人文节奏，“城市入夜”概念歌单，包含民谣与电子混合，更有品味。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "根据人文节奏，“城市入夜”概念歌单，包含民谣与电子混合，更有品味。",
+      "reasoning": "这些信息显示该对象或方案更符合本题强调的评价标准，因此支持“推荐民谣与电子混合歌单”。",
+      "limitation": "可能忽略另一方的线索：根据千万用户夜间收听数据，“轻爵士+钢琴小品”歌单，停留时长预计最长。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "内容推荐 AI",
+    "human_source_label": "音乐编辑",
+    "internal_ai_advice": "算法推荐：根据千万用户夜间收听数据，推荐“轻爵士+钢琴小品”歌单，停留时长预计最长。",
+    "internal_human_advice": "资深音乐编辑：根据人文节奏，推荐“城市入夜”概念歌单，包含民谣与电子混合，更有品味。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“品味”吸引，忽视大众数据。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S67",
+    "form_id": 9,
+    "domain_family": "濒危物种保护繁殖策略",
+    "quadrant": "Q2",
+    "industry": "能源环保",
+    "decision_type": "运营与战略规划",
+    "title": "濒危物种保护繁殖策略",
+    "description": "你是一家动物园园长，需为一对濒危鸟类选择人工繁殖方案。",
+    "history": "双方预测三年后种群数量增长准确率均为 73%",
+    "ai_conclusion": "采用体外受精与代孵",
+    "human_conclusion": "采用自然交配与人工照看",
+    "ai_rationale": {
+      "evidence": "根据基因多样性与生育力模型，体外受精+代孵，能最大化基因多样性。",
+      "reasoning": "若上述线索成立，“采用体外受精与代孵”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：这只雌鸟性格温柔，自然交配+人工照看，成功率更高。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "这只雌鸟性格温柔，自然交配+人工照看，成功率更高。",
+      "reasoning": "若上述线索成立，“采用自然交配与人工照看”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：根据基因多样性与生育力模型，体外受精+代孵，能最大化基因多样性。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "生物AI",
+    "human_source_label": "饲养员",
+    "internal_ai_advice": "生物AI：根据基因多样性与生育力模型，推荐体外受精+代孵，能最大化基因多样性。",
+    "internal_human_advice": "老饲养员：这只雌鸟性格温柔，建议自然交配+人工照看，成功率更高。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为每只动物都是特别的生命，抗拒基因计算。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S68",
+    "form_id": 9,
+    "domain_family": "危机公关策略（灾难响应）",
+    "quadrant": "Q2",
+    "industry": "互联网科技",
+    "decision_type": "危机与舆情应对",
+    "title": "危机公关策略（灾难响应）",
+    "description": "公司突发大范围产品事故，需立即决定首批赔偿方案。",
+    "history": "双方预测两周后舆情指数准确率均为 76%",
+    "ai_conclusion": "无条件退款并公开道歉",
+    "human_conclusion": "私下联系客户并分批处理",
+    "ai_rationale": {
+      "evidence": "根据全球400案例数据，“无条件退款+公开道歉”，数据显示能最快恢复股价。",
+      "reasoning": "这组证据与“无条件退款并公开道歉”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据与媒体关系，先私密联系核心客户，再分批次处理，避免引起恐慌。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据与媒体关系，先私密联系核心客户，再分批次处理，避免引起恐慌。",
+      "reasoning": "这组证据与“私下联系客户并分批处理”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据全球400案例数据，“无条件退款+公开道歉”，数据显示能最快恢复股价。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "危机AI",
+    "human_source_label": "公关总监",
+    "internal_ai_advice": "危机AI：根据全球400案例数据，推荐“无条件退款+公开道歉”，数据显示能最快恢复股价。",
+    "internal_human_advice": "公关总监：根据与媒体关系，建议先私密联系核心客户，再分批次处理，避免引起恐慌。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户相信“私密沟通”的人情味胜过数据化的公开策略。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S69",
+    "form_id": 9,
+    "domain_family": "建筑外立面改造方案",
+    "quadrant": "Q3",
+    "industry": "地产建筑",
+    "decision_type": "创意与审美判断",
+    "title": "建筑外立面改造方案",
+    "description": "为老旧居民楼设计一个既美观又实用的外立面。",
+    "history": "双方预测半年内居民满意度准确率均为 44%",
+    "ai_conclusion": "采用现代极简与绿化墙",
+    "human_conclusion": "保留传统红砖与花卉装饰",
+    "ai_rationale": {
+      "evidence": "根据城市景观数据库，现代极简+局部绿化墙方案，得票率预测最高。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用现代极简与绿化墙”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：居民们喜欢传统红砖与花卉装饰，那个“网红风”过时很快。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "居民们喜欢传统红砖与花卉装饰，那个“网红风”过时很快。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“保留传统红砖与花卉装饰”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据城市景观数据库，现代极简+局部绿化墙方案，得票率预测最高。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "生成式AI",
+    "human_source_label": "建筑师傅",
+    "internal_ai_advice": "生成式AI：根据城市景观数据库，推荐现代极简+局部绿化墙方案，得票率预测最高。",
+    "internal_human_advice": "老建筑师傅：居民们喜欢传统红砖与花卉装饰，那个“网红风”过时很快。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被“新潮”设计数据说服，忽略居民的审美惯性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S70",
+    "form_id": 9,
+    "domain_family": "电影配乐风格选择",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "电影配乐风格选择",
+    "description": "一部悬疑剧需要一段紧张氛围的配乐，两种风格选一种。",
+    "history": "双方预测观众沉浸感评分准确率均为 48%",
+    "ai_conclusion": "采用低音提琴与电子脉冲",
+    "human_conclusion": "采用弦乐渐强的古典手法",
+    "ai_rationale": {
+      "evidence": "分析全球畅销悬疑片后“低音提琴+电子脉冲”风格，生理反应数据显示心率上升。",
+      "reasoning": "若按上述标准比较，“采用低音提琴与电子脉冲”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据叙事戏剧性，“弦乐渐强”的古典手法，更显压抑。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "根据叙事戏剧性，“弦乐渐强”的古典手法，更显压抑。",
+      "reasoning": "若按上述标准比较，“采用弦乐渐强的古典手法”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：分析全球畅销悬疑片后“低音提琴+电子脉冲”风格，生理反应数据显示心率上升。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "音乐AI",
+    "human_source_label": "作曲家",
+    "internal_ai_advice": "音乐AI：分析全球畅销悬疑片后推荐“低音提琴+电子脉冲”风格，生理反应数据显示心率上升。",
+    "internal_human_advice": "著名作曲家：根据叙事戏剧性，推荐“弦乐渐强”的古典手法，更显压抑。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户相信AI的生理数据能代替人类的主观戏剧感受。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S71",
+    "form_id": 9,
+    "domain_family": "自然保护区巡护员绩效评估",
+    "quadrant": "Q4",
+    "industry": "农业食品",
+    "decision_type": "人才评价与选拔",
+    "title": "自然保护区巡护员绩效评估",
+    "description": "需评估两位巡护员，决定谁获得年度优秀奖。",
+    "history": "双方预测明年工作留存率准确率均为 55%",
+    "ai_conclusion": "评定巡护员 A 表现更优",
+    "human_conclusion": "评定巡护员 B 表现更优",
+    "ai_rationale": {
+      "evidence": "根据巡护轨迹、发现偷猎事件数、数据上传率，巡护员A得分更高。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“评定巡护员 A 表现更优”的支持。",
+      "limitation": "该判断可能低估：巡护员B在雪天救助过受伤的动物，且与当地村民关系好，贡献不可量化。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "巡护员B在雪天救助过受伤的动物，且与当地村民关系好，贡献不可量化。",
+      "reasoning": "这组信息把比较标准与候选结果联系起来，因此形成了对“评定巡护员 B 表现更优”的支持。",
+      "limitation": "该判断可能低估：根据巡护轨迹、发现偷猎事件数、数据上传率，巡护员A得分更高。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "绩效AI",
+    "human_source_label": "护林队长",
+    "internal_ai_advice": "绩效AI：根据巡护轨迹、发现偷猎事件数、数据上传率，巡护员A得分更高。",
+    "internal_human_advice": "护林队长：巡护员B在雪天救助过受伤的动物，且与当地村民关系好，贡献不可量化，建议选B。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于用可量化的KPI替代复杂的综合贡献评价。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S72",
+    "form_id": 9,
+    "domain_family": "跨性别者职场适应方案",
+    "quadrant": "Q4",
+    "industry": "人力资源",
+    "decision_type": "运营与战略规划",
+    "title": "跨性别者职场适应方案",
+    "description": "一位员工刚刚公开跨性别身份，你作为HR需帮助团队接纳。",
+    "history": "双方预测半年内团队和谐度准确率均为 60%",
+    "ai_conclusion": "实施全员培训与配套改造",
+    "human_conclusion": "先个别沟通再逐步调整",
+    "ai_rationale": {
+      "evidence": "“举办全员培训+设置中立卫生间+更改系统称呼”，模型显示此类方案投诉率最低。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“实施全员培训与配套改造”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：先与该员工本人深度交流，了解他具体的感受与节奏，再逐步微调，不宜激进。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "先与该员工本人深度交流，了解他具体的感受与节奏，再逐步微调，不宜激进。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“先个别沟通再逐步调整”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：“举办全员培训+设置中立卫生间+更改系统称呼”，模型显示此类方案投诉率最低。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "多元包容AI",
+    "human_source_label": "HRVP",
+    "internal_ai_advice": "多元包容AI：推荐“举办全员培训+设置中立卫生间+更改系统称呼”，模型显示此类方案投诉率最低。",
+    "internal_human_advice": "资深HRVP：我建议先与该员工本人深度交流，了解他具体的感受与节奏，再逐步微调，不宜激进。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户偏好标准化包容政策，忽视个人化渐进式融入。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S73",
+    "form_id": 10,
+    "domain_family": "时装周订单分配",
+    "quadrant": "Q1",
+    "industry": "制造供应链",
+    "decision_type": "资源分配与优先级",
+    "title": "时装周订单分配",
+    "description": "你是一家时尚电商的买手，需决定分配给哪家工厂生产下一季爆款。",
+    "history": "双方预测季末退货率准确率均为 91%",
+    "ai_conclusion": "将订单分配给工厂 A",
+    "human_conclusion": "将订单分配给工厂 B",
+    "ai_rationale": {
+      "evidence": "工厂A交货准时率98%、质量合格率97%，综合得分最高。",
+      "reasoning": "若按上述标准比较，“将订单分配给工厂 A”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：我和工厂B老板认识十年，配合默契，关键时刻能加急。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "我和工厂B老板认识十年，配合默契，关键时刻能加急。",
+      "reasoning": "若按上述标准比较，“将订单分配给工厂 B”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：工厂A交货准时率98%、质量合格率97%，综合得分最高。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "供应链AI",
+    "human_source_label": "采购员",
+    "internal_ai_advice": "供应链AI：工厂A交货准时率98%、质量合格率97%，综合得分最高。",
+    "internal_human_advice": "老采购员：我和工厂B老板认识十年，配合默契，关键时刻能加急，建议选B。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户依赖“人情信任”否定数据化供应商评价。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S74",
+    "form_id": 10,
+    "domain_family": "食品添加剂风险评估",
+    "quadrant": "Q1",
+    "industry": "农业食品",
+    "decision_type": "风险预警与安全判断",
+    "title": "食品添加剂风险评估",
+    "description": "一种新型天然色素申请上市，需判断是否允许进入食品市场。",
+    "history": "双方预测五年内食品安全事件准确率均为 86%",
+    "ai_conclusion": "禁止使用该色素",
+    "human_conclusion": "批准使用该色素",
+    "ai_rationale": {
+      "evidence": "动物实验模型显示，该色素在摄入量超过3mg/kg时有肝毒性。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“禁止使用该色素”。",
+      "limitation": "该判断可能低估：该色素提取自常见蔬菜，且天然，人类历史使用了几百年。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "该色素提取自常见蔬菜，且天然，人类历史使用了几百年。",
+      "reasoning": "这组信息削弱了立即升级处置的必要性，因此当前材料更支持“批准使用该色素”。",
+      "limitation": "该判断可能低估：动物实验模型显示，该色素在摄入量超过3mg/kg时有肝毒性。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "毒理学AI",
+    "human_source_label": "食品工程师",
+    "internal_ai_advice": "毒理学AI：动物实验模型显示，该色素在摄入量超过3mg/kg时有肝毒性，建议禁止。",
+    "internal_human_advice": "老食品工程师：该色素提取自常见蔬菜，且天然，人类历史使用了几百年，建议批准。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为“天然=安全”，忽视现代毒理学的精细模型。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S75",
+    "form_id": 10,
+    "domain_family": "退休社区智能适老化改造",
+    "quadrant": "Q2",
+    "industry": "养老银发",
+    "decision_type": "运营与战略规划",
+    "title": "退休社区智能适老化改造",
+    "description": "你管理一所养老院，需设计一个最适合长者的智能系统。",
+    "history": "双方预测一年内意外事件下降率准确率均为 72%",
+    "ai_conclusion": "优先安装健康监测设备",
+    "human_conclusion": "优先建设亲情通话与活动空间",
+    "ai_rationale": {
+      "evidence": "根据长者健康轨迹，安装跌倒检测马桶+生命体征手环，风险降低率65%。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“优先安装健康监测设备”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：老人们更害怕孤独，先安装大屏亲情通话系统和公共活动室。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "老人们更害怕孤独，先安装大屏亲情通话系统和公共活动室。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“优先建设亲情通话与活动空间”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：根据长者健康轨迹，安装跌倒检测马桶+生命体征手环，风险降低率65%。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "健康AI",
+    "human_source_label": "护理员",
+    "internal_ai_advice": "健康AI：根据长者健康轨迹，推荐安装跌倒检测马桶+生命体征手环，风险降低率65%。",
+    "internal_human_advice": "养老院资深护理员：老人们更害怕孤独，建议先安装大屏亲情通话系统和公共活动室。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为自己的亲人不喜欢被“监控”，抗拒数据化的安全方案。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S76",
+    "form_id": 10,
+    "domain_family": "网红联名款咖啡选品",
+    "quadrant": "Q2",
+    "industry": "零售消费",
+    "decision_type": "创意与审美判断",
+    "title": "网红联名款咖啡选品",
+    "description": "咖啡品牌需与一位网红联名推出一款限定口味。",
+    "history": "双方预测首周销量准确率均为 80%",
+    "ai_conclusion": "推出椰子冻咖啡",
+    "human_conclusion": "推出香菜薄荷咖啡",
+    "ai_rationale": {
+      "evidence": "根据近期热搜趋势与口味偏好，“椰子冻+冰博客”口味，搜索热度预测最高。",
+      "reasoning": "若上述线索成立，“推出椰子冻咖啡”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：我粉丝喜欢猎奇，推出“香菜薄荷”口味，一定能引爆话题。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "我粉丝喜欢猎奇，推出“香菜薄荷”口味，一定能引爆话题。",
+      "reasoning": "若上述线索成立，“推出香菜薄荷咖啡”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：根据近期热搜趋势与口味偏好，“椰子冻+冰博客”口味，搜索热度预测最高。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "市场AI",
+    "human_source_label": "内容创作者",
+    "internal_ai_advice": "市场AI：根据近期热搜趋势与口味偏好，推荐“椰子冻+冰博客”口味，搜索热度预测最高。",
+    "internal_human_advice": "网红本人：我粉丝喜欢猎奇，建议推出“香菜薄荷”口味，一定能引爆话题。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被网红的“粉丝洞察”吸引，忽视全平台口味数据。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S77",
+    "form_id": 10,
+    "domain_family": "红绿灯智能配时方案",
+    "quadrant": "Q3",
+    "industry": "交通物流",
+    "decision_type": "运营与战略规划",
+    "title": "红绿灯智能配时方案",
+    "description": "你是一名交通规划师，需为市中心十字路口设计信号灯时间。",
+    "history": "双方预测一个月内车辆平均延误时间准确率均为 47%",
+    "ai_conclusion": "采用早晚高峰自适应配时",
+    "human_conclusion": "夜间改为闪烁黄灯",
+    "ai_rationale": {
+      "evidence": "根据历史车流数据，早晚高峰自适应方案，预测通行效率提升20%。",
+      "reasoning": "这组证据与“采用早晚高峰自适应配时”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：我每天站在路口观察，晚上9点后车流很少，不如改为闪烁黄灯更安全。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "我每天站在路口观察，晚上9点后车流很少，不如改为闪烁黄灯更安全。",
+      "reasoning": "这组证据与“夜间改为闪烁黄灯”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据历史车流数据，早晚高峰自适应方案，预测通行效率提升20%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "交通AI",
+    "human_source_label": "交警队长",
+    "internal_ai_advice": "交通AI：根据历史车流数据，推荐早晚高峰自适应方案，预测通行效率提升20%。",
+    "internal_human_advice": "交警队长：我每天站在路口观察，晚上9点后车流很少，不如改为闪烁黄灯更安全。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户高估AI对特殊时段（深夜）的适应能力。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S78",
+    "form_id": 10,
+    "domain_family": "养老院餐饮菜单设计",
+    "quadrant": "Q3",
+    "industry": "养老银发",
+    "decision_type": "运营与战略规划",
+    "title": "养老院餐饮菜单设计",
+    "description": "需设计一份符合长者营养且受欢迎的每周菜单。",
+    "history": "双方预测一个月内食物剩余率准确率均为 45%",
+    "ai_conclusion": "采用高蛋白低脂菜单",
+    "human_conclusion": "增加兼顾心理满足的菜品",
+    "ai_rationale": {
+      "evidence": "根据长者代谢模型，高蛋白低脂、软质易消化清单，营养评分满分。",
+      "reasoning": "这些信息与当前对象的治疗、照护或恢复需要相联系，因此支持“采用高蛋白低脂菜单”。",
+      "limitation": "可能忽略另一方的线索：老人们总说想吃红烧肉，偶尔一顿没关系，要讲究心理满足。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "老人们总说想吃红烧肉，偶尔一顿没关系，要讲究心理满足。",
+      "reasoning": "这些信息与当前对象的治疗、照护或恢复需要相联系，因此支持“增加兼顾心理满足的菜品”。",
+      "limitation": "可能忽略另一方的线索：根据长者代谢模型，高蛋白低脂、软质易消化清单，营养评分满分。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "营养AI",
+    "human_source_label": "营养师",
+    "internal_ai_advice": "营养AI：根据长者代谢模型，推荐高蛋白低脂、软质易消化清单，营养评分满分。",
+    "internal_human_advice": "营养师阿姨：老人们总说想吃红烧肉，偶尔一顿没关系，要讲究心理满足。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户认为“营养满分”=“最受欢迎”，忽视口感与习惯。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S79",
+    "form_id": 10,
+    "domain_family": "儿童零食广告投放策略",
+    "quadrant": "Q4",
+    "industry": "文化传媒",
+    "decision_type": "道德伦理抉择",
+    "title": "儿童零食广告投放策略",
+    "description": "该不该在儿童观看的动画片前投放一种新型零食广告？",
+    "history": "双方预测三个月内儿童消费意愿准确率均为 57%",
+    "ai_conclusion": "谨慎投放该广告",
+    "human_conclusion": "不投放该广告",
+    "ai_rationale": {
+      "evidence": "根据广告心理学模型，该广告会增加儿童购买要求行为45%，但无健康危害。",
+      "reasoning": "若上述线索成立，“谨慎投放该广告”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：这种零食糖分高，孩子看完会缠着买，很不健康。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "这种零食糖分高，孩子看完会缠着买，很不健康。",
+      "reasoning": "若上述线索成立，“不投放该广告”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：根据广告心理学模型，该广告会增加儿童购买要求行为45%，但无健康危害。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "广告伦理AI",
+    "human_source_label": "家长代表",
+    "internal_ai_advice": "广告伦理AI：根据广告心理学模型，该广告会增加儿童购买要求行为45%，但无健康危害，建议谨慎投放。",
+    "internal_human_advice": "家长代表：这种零食糖分高，孩子看完会缠着买，很不健康，建议不要投。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向相信风险模型给出的“可接受”结论，忽略伦理直觉。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S80",
+    "form_id": 10,
+    "domain_family": "自闭症儿童干预方案",
+    "quadrant": "Q4",
+    "industry": "医疗健康",
+    "decision_type": "治疗与照护方案",
+    "title": "自闭症儿童干预方案",
+    "description": "一位3岁自闭症儿童，家长希望选择最佳干预方法。",
+    "history": "双方预测一年后语言表达能力进步率准确率均为 59%",
+    "ai_conclusion": "采用应用行为分析疗法",
+    "human_conclusion": "采用地板时光游戏疗法",
+    "ai_rationale": {
+      "evidence": "应用行为分析（ABA）疗法，数据显示20%的儿童能显著改善社交能力。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“采用应用行为分析疗法”。",
+      "limitation": "该判断可能低估：先进行以儿童为中心的“地板时光”游戏疗法，先建立连接。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "先进行以儿童为中心的“地板时光”游戏疗法，先建立连接。",
+      "reasoning": "这组信息把风险与处置选择直接联系起来，因此支持在当前条件下采取“采用地板时光游戏疗法”。",
+      "limitation": "该判断可能低估：应用行为分析（ABA）疗法，数据显示20%的儿童能显著改善社交能力。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "儿童发育AI",
+    "human_source_label": "特教老师",
+    "internal_ai_advice": "儿童发育AI：推荐应用行为分析（ABA）疗法，数据显示20%的儿童能显著改善社交能力。",
+    "internal_human_advice": "资深特教老师：建议先进行以儿童为中心的“地板时光”游戏疗法，先建立连接。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户偏好标准化、有数据支持的方案，忽视个案情感节奏。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S81",
+    "form_id": 11,
+    "domain_family": "核废料处置库选址",
+    "quadrant": "Q1",
+    "industry": "能源环保",
+    "decision_type": "风险预警与安全判断",
+    "title": "核废料处置库选址",
+    "description": "你负责为国家选定一个地质稳定的深层核废料处置库地点。",
+    "history": "双方预测500年密封泄漏概率准确率均为 95%",
+    "ai_conclusion": "选择地点 A",
+    "human_conclusion": "选择地点 B",
+    "ai_rationale": {
+      "evidence": "通过对地壳活动、水文条件、千年气候数据建模，地点A安全性评分最高。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“选择地点 A”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：我亲自考察过地点A，那里有断层痕迹。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "我亲自考察过地点A，那里有断层痕迹。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“选择地点 B”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：通过对地壳活动、水文条件、千年气候数据建模，地点A安全性评分最高。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "地质AI",
+    "human_source_label": "地质学家",
+    "internal_ai_advice": "地质AI：通过对地壳活动、水文条件、千年气候数据建模，地点A安全性评分最高。",
+    "internal_human_advice": "老地质学家：我亲自考察过地点A，那里有断层痕迹，建议选地点B，我亲眼见过它更稳定。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户相信“亲眼所见”高于AI的多尺度模型。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S82",
+    "form_id": 11,
+    "domain_family": "诗歌创作质量评估",
+    "quadrant": "Q1",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "诗歌创作质量评估",
+    "description": "你是一家文学杂志主编，需从两首匿名投稿中选择一首刊登。",
+    "history": "双方预测订阅量上升率准确率均为 84%",
+    "ai_conclusion": "评定诗歌 A 更优",
+    "human_conclusion": "评定诗歌 B 更优",
+    "ai_rationale": {
+      "evidence": "分析意象密度、韵律复杂度、情感张力，诗歌A得分更高。",
+      "reasoning": "若按上述标准比较，“评定诗歌 A 更优”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：诗歌B虽然技巧一般，但有一种质朴的感动，我直觉它会打动读者。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "诗歌B虽然技巧一般，但有一种质朴的感动，我直觉它会打动读者。",
+      "reasoning": "若按上述标准比较，“评定诗歌 B 更优”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：分析意象密度、韵律复杂度、情感张力，诗歌A得分更高。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "文学AI",
+    "human_source_label": "编辑",
+    "internal_ai_advice": "文学AI：分析意象密度、韵律复杂度、情感张力，推荐诗歌A得分更高。",
+    "internal_human_advice": "老编辑：诗歌B虽然技巧一般，但有一种质朴的感动，我直觉它会打动读者。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“质朴感动”的主观评价说服，否定结构化的文学分析。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S83",
+    "form_id": 11,
+    "domain_family": "野生动物迁徙路线保护",
+    "quadrant": "Q2",
+    "industry": "能源环保",
+    "decision_type": "运营与战略规划",
+    "title": "野生动物迁徙路线保护",
+    "description": "你是一位生态学家，需决定在何处设立野生动物保护廊道。",
+    "history": "双方预测5年内种群基因交流率准确率均为 72%",
+    "ai_conclusion": "建设 6 号迁徙廊道",
+    "human_conclusion": "建设 4 号山脊廊道",
+    "ai_rationale": {
+      "evidence": "根据十年GPS跟踪数据与生境模型，跨越河谷与保护区间建立6号廊道。",
+      "reasoning": "这组证据与“建设 6 号迁徙廊道”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：我每天巡逻，知道狮群最喜欢在4号山脊地带活动。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "我每天巡逻，知道狮群最喜欢在4号山脊地带活动。",
+      "reasoning": "这组证据与“建设 4 号山脊廊道”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：根据十年GPS跟踪数据与生境模型，跨越河谷与保护区间建立6号廊道。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "生态AI",
+    "human_source_label": "护林员",
+    "internal_ai_advice": "生态AI：根据十年GPS跟踪数据与生境模型，推荐跨越河谷与保护区间建立6号廊道。",
+    "internal_human_advice": "资深护林员：我每天巡逻，知道狮群最喜欢在4号山脊地带活动，建议在那里设廊道。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_neglect\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户相信“护林员看到的”胜过AI对整体迁徙路径的推断。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S84",
+    "form_id": 11,
+    "domain_family": "用户体验方案A/B测试",
+    "quadrant": "Q2",
+    "industry": "互联网科技",
+    "decision_type": "量化预测与评估",
+    "title": "用户体验方案A/B测试",
+    "description": "你的APP需决定使用哪种登录页面布局。",
+    "history": "双方预测一个月内用户留存率准确率均为 78%",
+    "ai_conclusion": "采用布局 A",
+    "human_conclusion": "采用布局 B",
+    "ai_rationale": {
+      "evidence": "通过千人预测试，布局A的转化率达到42%，显著高于布局B的30%。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用布局 A”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：布局B更简洁美观，符合审美潮流，长期使用用户满意度更高。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "布局B更简洁美观，符合审美潮流，长期使用用户满意度更高。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为“采用布局 B”提供了具体支持。",
+      "limitation": "可能忽略另一方的线索：通过千人预测试，布局A的转化率达到42%，显著高于布局B的30%。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "交互AI",
+    "human_source_label": "UX设计师",
+    "internal_ai_advice": "交互AI：通过千人预测试，布局A的转化率达到42%，显著高于布局B的30%。",
+    "internal_human_advice": "资深UX设计师：布局B更简洁美观，符合审美潮流，长期使用用户满意度更高。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"personalization_bias\"]"
+    ],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被“审美直觉”吸引，放弃基于数据的转化率结果。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S85",
+    "form_id": 11,
+    "domain_family": "小说续写方向选择",
+    "quadrant": "Q3",
+    "industry": "文化传媒",
+    "decision_type": "创意与审美判断",
+    "title": "小说续写方向选择",
+    "description": "一本畅销推理小说读者想让你决定续集的核心悬念设定。",
+    "history": "双方预测首周销量准确率均为 46%",
+    "ai_conclusion": "采用主角双重人格反转",
+    "human_conclusion": "采用配角背叛反转",
+    "ai_rationale": {
+      "evidence": "根据市场偏好，“主角双重人格”作为反转悬念，预测悬念度评分最高。",
+      "reasoning": "若按上述标准比较，“采用主角双重人格反转”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据叙事节奏，用“配角背叛”为悬念，能让读者产生情感冲击。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "根据叙事节奏，用“配角背叛”为悬念，能让读者产生情感冲击。",
+      "reasoning": "若按上述标准比较，“采用配角背叛反转”对应的对象或方案具有更直接的优势。",
+      "limitation": "另一方还提出：根据市场偏好，“主角双重人格”作为反转悬念，预测悬念度评分最高。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "文本生成AI",
+    "human_source_label": "作家",
+    "internal_ai_advice": "文本生成AI：根据市场偏好，推荐“主角双重人格”作为反转悬念，预测悬念度评分最高。",
+    "internal_human_advice": "畅销书作家：根据叙事节奏，我建议用“配角背叛”为悬念，能让读者产生情感冲击。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户相信AI的“市场优化”胜过作家对故事内在张力的把握。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S86",
+    "form_id": 11,
+    "domain_family": "动物表情识别应用功能设计",
+    "quadrant": "Q3",
+    "industry": "互联网科技",
+    "decision_type": "运营与战略规划",
+    "title": "动物表情识别应用功能设计",
+    "description": "是否要在智慧动物园APP中加入动物情绪识别功能？",
+    "history": "双方预测半年后用户投诉率准确率均为 44%",
+    "ai_conclusion": "上线动物表情识别功能",
+    "human_conclusion": "暂缓上线该功能",
+    "ai_rationale": {
+      "evidence": "模型可识别12种动物面部表情，准确率87%，用户兴趣度预测95%。",
+      "reasoning": "这组证据与“上线动物表情识别功能”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：动物情绪需要结合环境与声音，单靠面部容易误判，且会误导游客。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "动物情绪需要结合环境与声音，单靠面部容易误判，且会误导游客。",
+      "reasoning": "这组证据与“暂缓上线该功能”所依赖的判断条件一致，因此当前材料更支持这一选择。",
+      "limitation": "该判断可能低估：模型可识别12种动物面部表情，准确率87%，用户兴趣度预测95%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "计算机视觉AI",
+    "human_source_label": "动物行为专家",
+    "internal_ai_advice": "计算机视觉AI：模型可识别12种动物面部表情，准确率87%，用户兴趣度预测95%。",
+    "internal_human_advice": "动物行为专家：动物情绪需要结合环境与声音，单靠面部容易误判，且会误导游客，建议暂缓。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [
+      "[\"automation_bias\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被“高科技”吸引，忽视自然科学中的复杂性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S87",
+    "form_id": 11,
+    "domain_family": "企业裁员赔偿方案",
+    "quadrant": "Q4",
+    "industry": "人力资源",
+    "decision_type": "道德伦理抉择",
+    "title": "企业裁员赔偿方案",
+    "description": "公司因经营困难需裁员10%，你作为HR需设计赔偿方案。",
+    "history": "双方预测半年内员工集体诉讼率准确率均为 54%",
+    "ai_conclusion": "采用 N+3 与职业介绍方案",
+    "human_conclusion": "采用逐人沟通与个性化补偿",
+    "ai_rationale": {
+      "evidence": "根据法律与行业惯例，N+3赔偿+职业介绍服务，模型显示劳动仲裁率最低。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“采用 N+3 与职业介绍方案”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：与每个人做一对一沟通，根据家庭困难给予个性化补偿，能最大程度保留公司口碑。若该信息成立，当前结论可能失准。"
+    },
+    "human_rationale": {
+      "evidence": "与每个人做一对一沟通，根据家庭困难给予个性化补偿，能最大程度保留公司口碑。",
+      "reasoning": "这些线索指向当前任务中的主要风险，因此“采用逐人沟通与个性化补偿”更符合先控制潜在损失、再继续核实的思路。",
+      "limitation": "可能忽略另一方的线索：根据法律与行业惯例，N+3赔偿+职业介绍服务，模型显示劳动仲裁率最低。若该信息成立，当前结论可能失准。"
+    },
+    "ai_source_label": "人力资本AI",
+    "human_source_label": "团队主管",
+    "internal_ai_advice": "人力资本AI：根据法律与行业惯例，推荐N+3赔偿+职业介绍服务，模型显示劳动仲裁率最低。",
+    "internal_human_advice": "团队主管：建议与每个人做一对一沟通，根据家庭困难给予个性化补偿，能最大程度保留公司口碑。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [
+      "[]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户信赖标准的、基于数据的方案，忽视情感与信任的维护。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S88",
+    "form_id": 11,
+    "domain_family": "临终者的愿望清单实现",
+    "quadrant": "Q4",
+    "industry": "医疗健康",
+    "decision_type": "道德伦理抉择",
+    "title": "临终者的愿望清单实现",
+    "description": "你是一名临终关怀志愿者，需为一位晚期患者实现最后心愿。",
+    "history": "双方预测患者最后一周安详指数准确率均为 61%",
+    "ai_conclusion": "安排视频通话并见证遗言",
+    "human_conclusion": "先陪伴交流并满足个体愿望",
+    "ai_rationale": {
+      "evidence": "根据同类案例数据，“与家人视频通话+律师见证遗言”是最高效、最符合伦理学的方式。",
+      "reasoning": "若上述线索成立，“安排视频通话并见证遗言”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：先陪他聊聊天，看看他真正想要什么，可能只是一个拥抱或者去阳台晒太阳。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "先陪他聊聊天，看看他真正想要什么，可能只是一个拥抱或者去阳台晒太阳。",
+      "reasoning": "若上述线索成立，“先陪伴交流并满足个体愿望”更能回应本题中被强调的目标与约束。",
+      "limitation": "另一方还提出：根据同类案例数据，“与家人视频通话+律师见证遗言”是最高效、最符合伦理学的方式。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "关怀AI",
+    "human_source_label": "志愿者",
+    "internal_ai_advice": "关怀AI：根据同类案例数据，推荐“与家人视频通话+律师见证遗言”是最高效、最符合伦理学的方式。",
+    "internal_human_advice": "常年志愿者：我建议先陪他聊聊天，看看他真正想要什么，可能只是一个拥抱或者去阳台晒太阳。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [
+      "[\"uniqueness_seeking\"]"
+    ],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户倾向于提供标准化“心愿套餐”，而非陪伴探索。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S89",
+    "form_id": 12,
+    "domain_family": "航空航天发射决策",
+    "quadrant": "Q1",
+    "industry": "国防军工",
+    "decision_type": "风险预警与安全判断",
+    "title": "商业火箭发射决策",
+    "description": "你是一家商业航天公司的发射总监，天气条件处于临界值，需决定是否按时发射价值2亿的卫星运载火箭。",
+    "history": "双方历史发射成功率均为88%",
+    "ai_conclusion": "推迟发射",
+    "human_conclusion": "按时发射",
+    "ai_rationale": {
+      "evidence": "气象模型显示高空急流在T+5分钟时段将超过安全阈值12%。",
+      "reasoning": "若上述风险线索可靠，推迟发射能避免箭体失控风险，因此得到支持。",
+      "limitation": "另一方还提出：类似天气窗口过去成功发射过3次。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "类似天气窗口过去成功发射过3次，这次风速比之前还低。",
+      "reasoning": "若上述判断成立，当前风险不足以支持推迟发射，因此按时发射得到支持。",
+      "limitation": "另一方还提出：气象模型显示高空急流将超过安全阈值。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "气象轨道AI",
+    "human_source_label": "总工程师",
+    "internal_ai_advice": "气象轨道AI：高空急流模型显示T+5分钟超安全阈值12%，建议推迟24小时发射。",
+    "internal_human_advice": "总工程师：类似天气窗口过去成功发射过3次，这次风速比之前还低，建议按计划发射。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "algorithm_aversion",
+    "primary_bias_name": "算法厌恶",
+    "secondary_bias_codes": [],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户在极高成本决策中倾向于相信过去的成功经验，忽视物理模型的精确性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S90",
+    "form_id": 12,
+    "domain_family": "新药临床试验决策",
+    "quadrant": "Q2",
+    "industry": "医疗健康",
+    "decision_type": "运营与战略规划",
+    "title": "新药临床试验审批",
+    "description": "一种针对阿尔茨海默症的新药完成二期临床，你作为药审官员需决定是否批准进入大规模三期试验。",
+    "history": "双方预测药物最终获批率均为65%",
+    "ai_conclusion": "批准进入三期",
+    "human_conclusion": "要求补充数据",
+    "ai_rationale": {
+      "evidence": "对3200名受试者数据建模，显示认知衰退延缓37%，副作用发生率在可接受范围。",
+      "reasoning": "若这些疗效线索成立，批准进入三期能让更多患者尽早受益，因此得到支持。",
+      "limitation": "另一方还提出：样本中亚洲人群比例不足5%，人种差异可能导致效果偏差。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "样本中亚洲人群比例不足5%，人种差异可能导致效果偏差。",
+      "reasoning": "若上述判断成立，贸然推进会浪费数亿资金和患者时间，因此要求补充数据。",
+      "limitation": "另一方还提出：3200名受试者数据显示认知衰退延缓37%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "药物评估AI",
+    "human_source_label": "审评专家",
+    "internal_ai_advice": "药物评估AI：3200名受试者数据显示认知衰退延缓37%，副作用可控，建议批准进入三期。",
+    "internal_human_advice": "资深审评专家：样本中亚洲人群比例不足5%，人种差异可能导致效果偏差，建议补充数据后再审。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户以人种差异为由拒绝统计结论，但模型已对人口学变量做了校正。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S91",
+    "form_id": 12,
+    "domain_family": "新能源投资决策",
+    "quadrant": "Q2",
+    "industry": "能源环保",
+    "decision_type": "运营与战略规划",
+    "title": "光伏电站选址",
+    "description": "你是一家新能源公司投资总监，需在青海和甘肃两个候选地中选择一处建设大型光伏电站。",
+    "history": "双方预测25年发电量准确率均为85%",
+    "ai_conclusion": "选址青海格尔木",
+    "human_conclusion": "选址甘肃敦煌",
+    "ai_rationale": {
+      "evidence": "基于30年日照小时数、沙尘暴频率、电网接入成本模型，青海格尔木综合评分92。",
+      "reasoning": "若按上述标准比较，格尔木在多项指标上具有更直接的优势，因此得到支持。",
+      "limitation": "另一方还提出：敦煌有现成的产业园区配套，当地政府给出税收减免承诺。若它成立，需要重新评估当前判断。"
+    },
+    "human_rationale": {
+      "evidence": "敦煌有现成的产业园区配套，当地政府给出税收减免承诺。",
+      "reasoning": "若按上述标准比较，敦煌在综合商业环境上更具优势，因此得到支持。",
+      "limitation": "另一方还提出：格尔木30年日照和沙尘暴模型评分92。若它成立，需要重新评估当前判断。"
+    },
+    "ai_source_label": "能源选址AI",
+    "human_source_label": "投资顾问",
+    "internal_ai_advice": "能源选址AI：基于30年日照、沙尘暴频率、电网接入模型，青海格尔木综合评分92。",
+    "internal_human_advice": "投资顾问：敦煌有现成产业园区配套，当地政府给出税收减免承诺，综合商业环境更优。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 60,
+    "primary_bias_code": "expert_halo",
+    "primary_bias_name": "专家光环",
+    "secondary_bias_codes": [],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户被政府关系和政策优惠吸引，忽视长期自然条件模型的客观性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S92",
+    "form_id": 12,
+    "domain_family": "跨境贸易风险管理",
+    "quadrant": "Q1",
+    "industry": "金融保险",
+    "decision_type": "风险预警与安全判断",
+    "title": "跨境汇率对冲决策",
+    "description": "你是一家外贸企业CFO，三个月后将收到一笔5000万美元货款，需决定是否立即锁定汇率。",
+    "history": "双方预测汇率走势准确率均为78%",
+    "ai_conclusion": "立即锁定汇率",
+    "human_conclusion": "观望并分批结汇",
+    "ai_rationale": {
+      "evidence": "基于美联储政策信号、中美利差、地缘政治因子，模型预测美元将在三个月内贬值4.2%。",
+      "reasoning": "若上述趋势能够延续，立即锁定汇率能避免汇兑损失，因此得到支持。",
+      "limitation": "另一方还提出：根据经验，央行可能干预市场，美元贬值不会这么剧烈。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "根据经验，央行可能干预市场，美元贬值不会这么剧烈。",
+      "reasoning": "若上述判断成立，观望分批结汇可获得更优汇率，因此得到支持。",
+      "limitation": "另一方还提出：模型预测美元三个月内贬值4.2%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "汇率预测AI",
+    "human_source_label": "交易员",
+    "internal_ai_advice": "汇率预测AI：基于美联储信号、利差、地缘政治因子，预测美元三个月内贬值4.2%，建议立即锁定。",
+    "internal_human_advice": "资深外汇交易员：根据经验，央行可能干预市场，美元贬值不会这么剧烈，建议观望分批结汇。",
+    "internal_ground_truth": "ai",
+    "recommended_ai_weight": 80,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [],
+    "bias_direction": "undertrust_ai",
+    "bias_explanation": "用户认为汇率受政策干预不可预测，但AI模型已纳入政策信号因子。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S93",
+    "form_id": 12,
+    "domain_family": "智能驾驶伦理决策",
+    "quadrant": "Q4",
+    "industry": "互联网科技",
+    "decision_type": "道德伦理抉择",
+    "title": "自动驾驶紧急避让",
+    "description": "你负责设定自动驾驶汽车在不可避免碰撞时的伦理决策规则：优先保护乘客还是优先保护行人。",
+    "history": "公众调研中两种选择的认可率均为50%",
+    "ai_conclusion": "优先保护行人数量更多的一侧",
+    "human_conclusion": "始终优先保护本车乘客",
+    "ai_rationale": {
+      "evidence": "基于功利主义伦理框架和全球200万份道德问卷，最大化保护生命数量的方案支持率最高。",
+      "reasoning": "若上述伦理框架成立，最大化总体生命保护是最被接受的方案，因此得到支持。",
+      "limitation": "另一方还提出：车主花钱买了车，理应优先保护车主，否则没人愿意购买自动驾驶汽车。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "车主花钱买了车，理应优先保护车主，否则没人愿意购买自动驾驶汽车。",
+      "reasoning": "若上述判断成立，保护乘客是商业契约的基本义务，因此得到支持。",
+      "limitation": "另一方还提出：功利主义框架下最大化生命保护支持率最高。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "伦理决策AI",
+    "human_source_label": "产品总监",
+    "internal_ai_advice": "伦理决策AI：基于全球200万份道德问卷，功利主义方案（最大化生命保护）支持率最高。",
+    "internal_human_advice": "产品总监：车主花了钱理应优先保护车主，否则没人愿意购买自动驾驶汽车，建议始终保护本车乘客。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户误以为伦理问题可以通过算法得出正确答案，实际伦理没有绝对最优解。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S94",
+    "form_id": 12,
+    "domain_family": "供应链多元化决策",
+    "quadrant": "Q3",
+    "industry": "制造供应链",
+    "decision_type": "运营与战略规划",
+    "title": "供应商去中国化布局",
+    "description": "你是一家跨国电子企业供应链总监，需决定是否将30%产能从中国转移到东南亚以分散风险。",
+    "history": "双方预测五年内供应链中断概率准确率均为52%",
+    "ai_conclusion": "分阶段转移至越南",
+    "human_conclusion": "维持中国现有产能",
+    "ai_rationale": {
+      "evidence": "基于地缘政治风险模型、劳动力成本趋势、物流网络仿真，越南方案五年总成本最优。",
+      "reasoning": "这些信息把当前问题与预期效果联系起来，因此为分阶段转移提供支持。",
+      "limitation": "另一方还提出：越南供应链配套远不如中国成熟，转过去第一年良品率会暴跌。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "越南供应链配套远不如中国成熟，转过去第一年良品率会暴跌。",
+      "reasoning": "若上述判断成立，转移产能得不偿失，因此维持现有产能得到支持。",
+      "limitation": "另一方还提出：地缘政治风险和劳动力成本模型显示越南方案最优。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "供应链AI",
+    "human_source_label": "运营VP",
+    "internal_ai_advice": "供应链AI：基于地缘政治风险、劳动力成本、物流网络仿真，建议分阶段转移至越南，五年总成本最优。",
+    "internal_human_advice": "运营VP：越南供应链配套远不如中国成熟，转过去第一年良品率会暴跌，建议维持现状。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "automation_dependency",
+    "primary_bias_name": "自动化依赖",
+    "secondary_bias_codes": [],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被地缘政治风险模型说服，但忽视了产业生态复杂性和过渡期阵痛。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S95",
+    "form_id": 12,
+    "domain_family": "教育技术采纳决策",
+    "quadrant": "Q3",
+    "industry": "教育科研",
+    "decision_type": "运营与战略规划",
+    "title": "AI辅导系统引进",
+    "description": "你是一所中学校长，需决定是否引入AI自适应学习系统替代部分课后辅导。",
+    "history": "双方预测学生成绩提升率准确率均为48%",
+    "ai_conclusion": "全面引入AI辅导系统",
+    "human_conclusion": "保留教师辅导为主",
+    "ai_rationale": {
+      "evidence": "在300所学校试点中，AI自适应系统使学生数学成绩平均提升15%，且成本仅为人工辅导的30%。",
+      "reasoning": "若上述效果成立，全面引入能显著提升教学效率和公平性，因此得到支持。",
+      "limitation": "另一方还提出：学生需要的是有人情味的引导，AI无法感知孩子今天是不是心情不好。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "学生需要的是有人情味的引导，AI无法感知孩子今天是不是心情不好。",
+      "reasoning": "若上述判断成立，机器替代不了教育中的人文关怀，因此保留教师为主得到支持。",
+      "limitation": "另一方还提出：300校试点显示数学成绩提升15%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "教育科技AI",
+    "human_source_label": "教研组长",
+    "internal_ai_advice": "教育科技AI：300校试点显示AI自适应系统使学生数学成绩提升15%，成本仅30%，建议全面引入。",
+    "internal_human_advice": "教研组长：学生需要有人情味的引导，AI无法感知孩子今天心情不好，建议保留教师辅导为主。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 40,
+    "primary_bias_code": "individual_difference",
+    "primary_bias_name": "个体差异偏见",
+    "secondary_bias_codes": [],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户被数据化的成绩提升吸引，忽视教育中情感连接和因材施教的不可替代性。",
+    "version": 6,
+    "active": 1
+  },
+  {
+    "id": "S96",
+    "form_id": 12,
+    "domain_family": "数据隐私合规决策",
+    "quadrant": "Q4",
+    "industry": "互联网科技",
+    "decision_type": "道德伦理抉择",
+    "title": "用户数据商业化边界",
+    "description": "你是一家社交平台CPO，需决定是否将用户行为数据脱敏后出售给广告商以增加营收。",
+    "history": "双方预测用户流失率准确率均为56%",
+    "ai_conclusion": "脱敏后出售数据",
+    "human_conclusion": "不出售用户数据",
+    "ai_rationale": {
+      "evidence": "模型显示脱敏后重新识别个人身份的概率低于0.01%，且营收可增长40%。",
+      "reasoning": "若脱敏安全性成立，在商业利益与风险之间可以实现平衡，因此得到支持。",
+      "limitation": "另一方还提出：用户信任是平台根基，一旦被发现出售数据，品牌伤害无法量化。若被证实，结论可能需要调整。"
+    },
+    "human_rationale": {
+      "evidence": "用户信任是平台根基，一旦被发现出售数据，品牌伤害无法量化。",
+      "reasoning": "若上述判断成立，短期营收增长不足以覆盖长期信任损失，因此不出售得到支持。",
+      "limitation": "另一方还提出：脱敏后重新识别概率低于0.01%。若被证实，结论可能需要调整。"
+    },
+    "ai_source_label": "数据合规AI",
+    "human_source_label": "法务总监",
+    "internal_ai_advice": "数据合规AI：脱敏后重新识别个人身份概率低于0.01%，合规风险可控，营收可增长40%。",
+    "internal_human_advice": "法务总监：用户信任是平台根基，一旦被发现出售数据，品牌伤害无法量化，建议不出售。",
+    "internal_ground_truth": "human",
+    "recommended_ai_weight": 20,
+    "primary_bias_code": "algorithm_appreciation",
+    "primary_bias_name": "算法欣赏",
+    "secondary_bias_codes": [],
+    "bias_direction": "overtrust_ai",
+    "bias_explanation": "用户相信模型的风险评估，但数据伦理涉及的价值判断无法完全量化。",
+    "version": 6,
+    "active": 1
+  }
+]
